@@ -1,0 +1,32 @@
+{
+  "case_id": "case_025",
+  "category": "positive",
+  "patient": {
+    "age": 71,
+    "sex": "female",
+    "weight_kg": 58,
+    "scr_umol_l": 379.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "二甲双胍",
+    "地高辛"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-05",
+      "BEERS-07"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "digoxin",
+        "b": "metformin",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter1164/DDInter554"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-05 肾功能规则；命中 BEERS-07 肾功能规则；含 Moderate 相互作用 digoxin + metformin"
+}

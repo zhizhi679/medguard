@@ -1,0 +1,10 @@
+{
+  "age": 66,
+  "sex": "female",
+  "weight_kg": 50,
+  "diagnoses": [],
+  "drugs": [
+    "地高辛"
+  ],
+  "durations": {}
+}

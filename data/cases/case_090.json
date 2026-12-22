@@ -1,0 +1,21 @@
+{
+  "case_id": "case_090",
+  "category": "distractor",
+  "patient": {
+    "age": 68,
+    "sex": "female",
+    "weight_kg": 88,
+    "scr_umol_l": 60.1,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "地高辛"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "CrCl 约 45，未达 30，不应触发"
+}

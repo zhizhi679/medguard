@@ -1,0 +1,25 @@
+{
+  "case_id": "case_036",
+  "category": "positive",
+  "patient": {
+    "age": 72,
+    "sex": "male",
+    "weight_kg": 67,
+    "scr_umol_l": 207.2,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "螺内酯",
+    "地西泮"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-01",
+      "BEERS-06"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "命中 BEERS-01 年龄规则；命中 BEERS-06 肾功能规则"
+}

@@ -1,0 +1,34 @@
+{
+  "case_id": "case_012",
+  "category": "positive",
+  "patient": {
+    "age": 66,
+    "sex": "male",
+    "weight_kg": 54,
+    "scr_umol_l": 327.1,
+    "diagnoses": [],
+    "durations": {
+      "泮托拉唑": 11
+    }
+  },
+  "drugs": [
+    "螺内酯",
+    "泮托拉唑"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-04",
+      "BEERS-06"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "pantoprazole",
+        "b": "spironolactone",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter1388/DDInter1707"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-04 用药时长规则；命中 BEERS-06 肾功能规则；含 Unknown 相互作用 pantoprazole + spironolactone"
+}

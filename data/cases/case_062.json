@@ -1,0 +1,29 @@
+{
+  "case_id": "case_062",
+  "category": "positive",
+  "patient": {
+    "age": 72,
+    "sex": "female",
+    "weight_kg": 73,
+    "scr_umol_l": 80.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "quinine",
+    "ribociclib"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "quinine",
+        "b": "ribociclib",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1557/DDInter1588"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 quinine + ribociclib"
+}

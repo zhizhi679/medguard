@@ -1,0 +1,23 @@
+{
+  "case_id": "case_008",
+  "category": "positive",
+  "patient": {
+    "age": 79,
+    "sex": "female",
+    "weight_kg": 55,
+    "scr_umol_l": 166.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "地高辛"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-07"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "命中 BEERS-07 肾功能规则"
+}

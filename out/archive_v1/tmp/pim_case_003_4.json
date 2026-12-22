@@ -1,0 +1,12 @@
+{
+  "age": 62,
+  "sex": "male",
+  "weight_kg": 90,
+  "scr_umol_l": 85.3,
+  "diagnoses": [],
+  "drugs": [
+    "celecoxib",
+    "prednisone"
+  ],
+  "durations": {}
+}

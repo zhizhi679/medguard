@@ -1,0 +1,13 @@
+{
+  "age": 83,
+  "sex": "female",
+  "weight_kg": 74,
+  "scr_umol_l": 55.0,
+  "diagnoses": [],
+  "drugs": [
+    "泮托拉唑"
+  ],
+  "durations": {
+    "泮托拉唑": 5
+  }
+}

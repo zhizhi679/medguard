@@ -1,0 +1,23 @@
+{
+  "case_id": "case_116",
+  "category": "distractor",
+  "patient": {
+    "age": 85,
+    "sex": "male",
+    "weight_kg": 85,
+    "scr_umol_l": 95.7,
+    "diagnoses": [],
+    "durations": {
+      "奥美拉唑": 2
+    }
+  },
+  "drugs": [
+    "奥美拉唑"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "PPI 用药 2 周未超 8 周，不应触发"
+}

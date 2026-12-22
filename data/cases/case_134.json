@@ -1,0 +1,23 @@
+{
+  "case_id": "case_134",
+  "category": "boundary",
+  "patient": {
+    "age": 65,
+    "sex": "male",
+    "weight_kg": 84,
+    "scr_umol_l": 72.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "双氯芬酸"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-03"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：age=65（触发 BEERS-03）"
+}

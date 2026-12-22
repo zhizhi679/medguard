@@ -1,0 +1,21 @@
+{
+  "case_id": "case_113",
+  "category": "distractor",
+  "patient": {
+    "age": 76,
+    "sex": "female",
+    "weight_kg": 59,
+    "scr_umol_l": 55.5,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "塞来昔布"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "塞来昔布 属联用规则药物，但未与联用搭档同用，不应触发"
+}

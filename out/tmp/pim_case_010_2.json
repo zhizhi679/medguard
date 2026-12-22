@@ -1,0 +1,12 @@
+{
+  "age": 80,
+  "sex": "female",
+  "weight_kg": 86,
+  "scr_umol_l": 60.5,
+  "diagnoses": [],
+  "drugs": [
+    "培哚普利",
+    "螺内酯"
+  ],
+  "durations": {}
+}

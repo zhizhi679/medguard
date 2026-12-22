@@ -1,0 +1,21 @@
+{
+  "case_id": "case_119",
+  "category": "distractor",
+  "patient": {
+    "age": 72,
+    "sex": "female",
+    "weight_kg": 52,
+    "scr_umol_l": 43.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "缬沙坦"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "缬沙坦 不在任何规则覆盖内，不应触发"
+}

@@ -1,0 +1,12 @@
+{
+  "age": 79,
+  "sex": "female",
+  "weight_kg": 73,
+  "scr_umol_l": 46.9,
+  "diagnoses": [],
+  "drugs": [
+    "ulipristal",
+    "venetoclax"
+  ],
+  "durations": {}
+}

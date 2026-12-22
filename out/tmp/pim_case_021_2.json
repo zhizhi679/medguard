@@ -1,0 +1,12 @@
+{
+  "age": 80,
+  "sex": "male",
+  "weight_kg": 79,
+  "scr_umol_l": 85.6,
+  "diagnoses": [],
+  "drugs": [
+    "布洛芬",
+    "呋塞米"
+  ],
+  "durations": {}
+}

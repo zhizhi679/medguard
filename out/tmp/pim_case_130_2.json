@@ -1,0 +1,11 @@
+{
+  "age": 65,
+  "sex": "female",
+  "weight_kg": 73,
+  "scr_umol_l": 72.3,
+  "diagnoses": [],
+  "drugs": [
+    "格列吡嗪"
+  ],
+  "durations": {}
+}

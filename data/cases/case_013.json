@@ -1,0 +1,39 @@
+{
+  "case_id": "case_013",
+  "category": "positive",
+  "patient": {
+    "age": 73,
+    "sex": "male",
+    "weight_kg": 88,
+    "scr_umol_l": 68.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "培哚普利",
+    "螺内酯",
+    "格列吡嗪"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-02",
+      "BEERS-11"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "glipizide",
+        "b": "perindopril",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter1431/DDInter826"
+      },
+      {
+        "a": "glipizide",
+        "b": "spironolactone",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter1707/DDInter826"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-02 年龄规则；命中 BEERS-11 联用规则；含 Moderate 相互作用 glipizide + perindopril；含 Unknown 相互作用 glipizide + spironolactone"
+}

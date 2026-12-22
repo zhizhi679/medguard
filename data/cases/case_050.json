@@ -1,0 +1,29 @@
+{
+  "case_id": "case_050",
+  "category": "positive",
+  "patient": {
+    "age": 74,
+    "sex": "male",
+    "weight_kg": 57,
+    "scr_umol_l": 66.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "dexamethasone",
+    "iohexol"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "dexamethasone",
+        "b": "iohexol",
+        "level": "Major",
+        "source_id": "DDInter:DDInter513/DDInter960"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 dexamethasone + iohexol"
+}

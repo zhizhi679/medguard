@@ -1,0 +1,21 @@
+{
+  "case_id": "case_099",
+  "category": "distractor",
+  "patient": {
+    "age": 80,
+    "sex": "male",
+    "weight_kg": 76,
+    "scr_umol_l": 78.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "波立维"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "波立维 不在任何规则覆盖内，不应触发"
+}

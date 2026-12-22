@@ -1,0 +1,23 @@
+{
+  "case_id": "case_122",
+  "category": "boundary",
+  "patient": {
+    "age": 65,
+    "sex": "female",
+    "weight_kg": 50,
+    "scr_umol_l": 52.2,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "地西泮"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-01"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：age=65（触发 BEERS-01）"
+}

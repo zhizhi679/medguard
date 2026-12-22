@@ -1,0 +1,33 @@
+{
+  "case_id": "case_014",
+  "category": "positive",
+  "patient": {
+    "age": 74,
+    "sex": "female",
+    "weight_kg": 55,
+    "scr_umol_l": 42.6,
+    "diagnoses": [],
+    "durations": {
+      "泮托拉唑": 2
+    }
+  },
+  "drugs": [
+    "左甲状腺素",
+    "泮托拉唑"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-12"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "levothyroxine",
+        "b": "pantoprazole",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter1388/DDInter1064"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-12 联用规则；含 Moderate 相互作用 levothyroxine + pantoprazole"
+}

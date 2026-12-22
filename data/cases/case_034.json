@@ -1,0 +1,32 @@
+{
+  "case_id": "case_034",
+  "category": "positive",
+  "patient": {
+    "age": 79,
+    "sex": "male",
+    "weight_kg": 52,
+    "scr_umol_l": 324.5,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "布洛芬",
+    "二甲双胍"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-03",
+      "BEERS-05"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "ibuprofen",
+        "b": "metformin",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter1164/DDInter900"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-03 年龄规则；命中 BEERS-05 肾功能规则；含 Moderate 相互作用 ibuprofen + metformin"
+}

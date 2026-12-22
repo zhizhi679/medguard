@@ -1,0 +1,29 @@
+{
+  "case_id": "case_076",
+  "category": "positive",
+  "patient": {
+    "age": 69,
+    "sex": "female",
+    "weight_kg": 56,
+    "scr_umol_l": 65.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "buprenorphine",
+    "siponimod"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "buprenorphine",
+        "b": "siponimod",
+        "level": "Major",
+        "source_id": "DDInter:DDInter251/DDInter1676"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 buprenorphine + siponimod"
+}

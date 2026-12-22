@@ -1,0 +1,21 @@
+{
+  "case_id": "case_091",
+  "category": "distractor",
+  "patient": {
+    "age": 83,
+    "sex": "male",
+    "weight_kg": 67,
+    "scr_umol_l": 46.0,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "氨氯地平"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "氨氯地平 不在任何规则覆盖内，不应触发"
+}

@@ -1,0 +1,12 @@
+{
+  "age": 72,
+  "sex": "male",
+  "weight_kg": 46,
+  "scr_umol_l": 37.7,
+  "diagnoses": [],
+  "drugs": [
+    "双氯芬酸",
+    "泼尼松"
+  ],
+  "durations": {}
+}

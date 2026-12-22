@@ -1,0 +1,23 @@
+{
+  "case_id": "case_004",
+  "category": "positive",
+  "patient": {
+    "age": 75,
+    "sex": "female",
+    "weight_kg": 54,
+    "scr_umol_l": 50.2,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "双氯芬酸"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-03"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "命中 BEERS-03 年龄规则"
+}

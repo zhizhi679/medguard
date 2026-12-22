@@ -1,0 +1,14 @@
+{
+  "age": 66,
+  "sex": "male",
+  "weight_kg": 54,
+  "scr_umol_l": 327.1,
+  "diagnoses": [],
+  "drugs": [
+    "螺内酯",
+    "泮托拉唑"
+  ],
+  "durations": {
+    "泮托拉唑": 11
+  }
+}

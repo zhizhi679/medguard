@@ -1,0 +1,12 @@
+{
+  "age": 72,
+  "sex": "female",
+  "weight_kg": 55,
+  "scr_umol_l": 162.6,
+  "diagnoses": [],
+  "drugs": [
+    "布洛芬",
+    "螺内酯"
+  ],
+  "durations": {}
+}

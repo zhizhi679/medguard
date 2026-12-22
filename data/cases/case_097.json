@@ -1,0 +1,21 @@
+{
+  "case_id": "case_097",
+  "category": "distractor",
+  "patient": {
+    "age": 73,
+    "sex": "male",
+    "weight_kg": 50,
+    "scr_umol_l": 46.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "依那普利"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "依那普利 属联用规则药物，但未与联用搭档同用，不应触发"
+}

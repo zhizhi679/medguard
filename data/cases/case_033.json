@@ -1,0 +1,32 @@
+{
+  "case_id": "case_033",
+  "category": "positive",
+  "patient": {
+    "age": 78,
+    "sex": "female",
+    "weight_kg": 47,
+    "scr_umol_l": 304.1,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "二甲双胍",
+    "阿普唑仑"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-01",
+      "BEERS-05"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "alprazolam",
+        "b": "metformin",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter1164/DDInter54"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-01 年龄规则；命中 BEERS-05 肾功能规则；含 Unknown 相互作用 alprazolam + metformin"
+}

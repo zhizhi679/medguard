@@ -1,0 +1,11 @@
+{
+  "age": 68,
+  "sex": "female",
+  "weight_kg": 85,
+  "scr_umol_l": 245.6,
+  "diagnoses": [],
+  "drugs": [
+    "二甲双胍"
+  ],
+  "durations": {}
+}

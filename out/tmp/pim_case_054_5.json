@@ -1,0 +1,12 @@
+{
+  "age": 72,
+  "sex": "male",
+  "weight_kg": 86,
+  "scr_umol_l": 69.0,
+  "diagnoses": [],
+  "drugs": [
+    "inotersen",
+    "streptozocin"
+  ],
+  "durations": {}
+}

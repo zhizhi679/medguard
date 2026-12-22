@@ -1,0 +1,24 @@
+{
+  "case_id": "case_010",
+  "category": "positive",
+  "patient": {
+    "age": 80,
+    "sex": "female",
+    "weight_kg": 86,
+    "scr_umol_l": 60.5,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "培哚普利",
+    "螺内酯"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-11"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "命中 BEERS-11 联用规则"
+}

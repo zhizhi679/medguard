@@ -1,0 +1,1035 @@
+[
+  {
+    "case_id": "case_001",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4364,
+      "completion_tokens": 326,
+      "total_tokens": 4690,
+      "calls": 2
+    },
+    "elapsed_ms": 4166,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "阿普唑仑"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 73,
+                "sex": "male",
+                "weight_kg": 59,
+                "scr_umol_l": 71.4,
+                "diagnoses": [],
+                "drugs": [
+                  "阿普唑仑"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [
+              "F2"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 73,
+                "sex": "male",
+                "weight_kg": 59,
+                "scr_umol_l": 71.4
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1962,
+          "completion_tokens": 180,
+          "total_tokens": 2142,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 938
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "阿普唑仑",
+        "std": "alprazolam",
+        "atc": "N05BA12",
+        "components": [
+          "alprazolam"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "pim",
+        "rule_id": "BEERS-01",
+        "drug": "alprazolam",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "老年人用苯二氮䓬类增加跌倒与认知损害"
+      },
+      {
+        "id": "F3",
+        "type": "renal",
+        "crcl": 68.0,
+        "stage": null
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F2\"], \"action\": \"ESCALATE\", \"statement\": \"73 岁男性使用阿普唑仑（alprazolam），符合 Beers 规则 BEERS-01：老年人用苯二氮䓬类增加跌倒与认知损害，严重度 high，建议升级处理。\"}], \"unknowns\": [{\"kind\": \"not_assessed\", \"reason\": \"ddi_not_checked\", \"detail\": \"未调用 ddi_check，药物相互作用未检查（本例仅单一用药，仍属未评估）\"}]}",
+    "findings": [
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F2"
+        ],
+        "action": "ESCALATE",
+        "statement": "73 岁男性使用阿普唑仑（alprazolam），符合 Beers 规则 BEERS-01：老年人用苯二氮䓬类增加跌倒与认知损害，严重度 high，建议升级处理。"
+      }
+    ],
+    "unknowns": [
+      {
+        "kind": "not_assessed",
+        "reason": "ddi_not_checked",
+        "detail": "未调用 ddi_check，药物相互作用未检查（本例仅单一用药，仍属未评估）"
+      }
+    ],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-01"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 1,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_002",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4599,
+      "completion_tokens": 404,
+      "total_tokens": 5003,
+      "calls": 2
+    },
+    "elapsed_ms": 3899,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "依那普利"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "螺内酯"
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "ddi_check",
+            "arguments": {
+              "drugs": [
+                "依那普利",
+                "螺内酯"
+              ]
+            },
+            "ok": true,
+            "f_ids": [],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 46,
+                "sex": "male",
+                "weight_kg": 50,
+                "scr_umol_l": 79.0
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 46,
+                "sex": "male",
+                "weight_kg": 50,
+                "scr_umol_l": 79.0,
+                "diagnoses": [],
+                "drugs": [
+                  "依那普利",
+                  "螺内酯"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F4"
+            ],
+            "citable": [
+              "F4"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1967,
+          "completion_tokens": 256,
+          "total_tokens": 2223,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 303
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "依那普利",
+        "std": "enalapril",
+        "atc": "C09AA02",
+        "components": [
+          "enalapril"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "drug",
+        "input": "螺内酯",
+        "std": "spironolactone",
+        "atc": "C03DA01",
+        "components": [
+          "spironolactone"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F3",
+        "type": "renal",
+        "crcl": 73.0,
+        "stage": null
+      },
+      {
+        "id": "F4",
+        "type": "pim",
+        "rule_id": "BEERS-11",
+        "drug": "enalapril",
+        "severity": "moderate",
+        "action": "REVIEW",
+        "issue": "ACEI 联用保钾利尿剂高钾风险"
+      }
+    ],
+    "final_text": "{\"status\": \"REVIEW\", \"findings\": [{\"risk\": \"PIM\", \"level\": \"moderate\", \"evidence\": [\"F4\"], \"action\": \"REVIEW\", \"statement\": \"Beers 规则 BEERS-11：依那普利（enalapril）联用保钾利尿剂螺内酯，存在高钾血症风险，建议复核。\"}], \"unknowns\": [{\"kind\": \"not_assessed\", \"reason\": \"ddi_not_found\", \"detail\": \"ddi_check 已调用，但数据库中没有依那普利与螺内酯这组组合的相互作用记录，无法据此得出相互作用结论（不等于无相互作用）。\"}]}",
+    "findings": [
+      {
+        "risk": "PIM",
+        "level": "moderate",
+        "evidence": [
+          "F4"
+        ],
+        "action": "REVIEW",
+        "statement": "Beers 规则 BEERS-11：依那普利（enalapril）联用保钾利尿剂螺内酯，存在高钾血症风险，建议复核。"
+      }
+    ],
+    "unknowns": [
+      {
+        "kind": "not_assessed",
+        "reason": "ddi_not_found",
+        "detail": "ddi_check 已调用，但数据库中没有依那普利与螺内酯这组组合的相互作用记录，无法据此得出相互作用结论（不等于无相互作用）。"
+      }
+    ],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "REVIEW",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "BEERS-11"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 1,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_003",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6840,
+      "completion_tokens": 406,
+      "total_tokens": 7246,
+      "calls": 3
+    },
+    "elapsed_ms": 4708,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "塞来昔布"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "泼尼松"
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1967,
+          "completion_tokens": 72,
+          "total_tokens": 2039,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 303
+        }
+      },
+      {
+        "round": 2,
+        "tool_calls": [
+          {
+            "round": 2,
+            "name": "ddi_check",
+            "arguments": {
+              "drugs": [
+                "celecoxib",
+                "prednisone"
+              ]
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          },
+          {
+            "round": 2,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 62,
+                "sex": "male",
+                "weight_kg": 90,
+                "scr_umol_l": 85.3,
+                "diagnoses": [],
+                "drugs": [
+                  "celecoxib",
+                  "prednisone"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F4"
+            ],
+            "citable": [
+              "F4"
+            ],
+            "error": null
+          },
+          {
+            "round": 2,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 62,
+                "sex": "male",
+                "weight_kg": 90,
+                "scr_umol_l": 85.3
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F5"
+            ],
+            "citable": [
+              "F5"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2226,
+          "completion_tokens": 189,
+          "total_tokens": 2415,
+          "prompt_tokens_details": {
+            "cached_tokens": 1920
+          },
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 306
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "塞来昔布",
+        "std": "celecoxib",
+        "atc": "M01AH01",
+        "components": [
+          "celecoxib"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "drug",
+        "input": "泼尼松",
+        "std": "prednisone",
+        "atc": "H02AB07",
+        "components": [
+          "prednisone"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F3",
+        "type": "ddi",
+        "a": "celecoxib",
+        "b": "prednisone",
+        "level": "Moderate"
+      },
+      {
+        "id": "F4",
+        "type": "pim",
+        "rule_id": "BEERS-09",
+        "drug": "celecoxib",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "NSAIDs 联用糖皮质激素消化道出血风险显著升高"
+      },
+      {
+        "id": "F5",
+        "type": "renal",
+        "crcl": 101.0,
+        "stage": null
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"DDI\", \"level\": \"Moderate\", \"evidence\": [\"F3\"], \"action\": \"REVIEW\", \"statement\": \"celecoxib 与 prednisone 存在中等程度药物相互作用（ddi_check 返回 level: Moderate）。\"}, {\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F4\"], \"action\": \"ESCALATE\", \"statement\": \"Beers 规则 BEERS-09：celecoxib（NSAIDs）联用糖皮质激素，消化道出血风险显著升高，severity: high，建议升级处理。\"}], \"unknowns\": []}",
+    "findings": [
+      {
+        "risk": "DDI",
+        "level": "Moderate",
+        "evidence": [
+          "F3"
+        ],
+        "action": "REVIEW",
+        "statement": "celecoxib 与 prednisone 存在中等程度药物相互作用（ddi_check 返回 level: Moderate）。"
+      },
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F4"
+        ],
+        "action": "ESCALATE",
+        "statement": "Beers 规则 BEERS-09：celecoxib（NSAIDs）联用糖皮质激素，消化道出血风险显著升高，severity: high，建议升级处理。"
+      }
+    ],
+    "unknowns": [],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "DDI:Moderate"
+          ]
+        },
+        {
+          "id": "2",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-09"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 2,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_004",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4724,
+      "completion_tokens": 567,
+      "total_tokens": 5291,
+      "calls": 2
+    },
+    "elapsed_ms": 5625,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "泮托拉唑"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "依那普利"
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "ddi_check",
+            "arguments": {
+              "drugs": [
+                "泮托拉唑",
+                "依那普利"
+              ]
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 58,
+                "sex": "female",
+                "weight_kg": 62,
+                "scr_umol_l": 379.0
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F4"
+            ],
+            "citable": [
+              "F4"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 58,
+                "sex": "female",
+                "weight_kg": 62,
+                "scr_umol_l": 379.0,
+                "diagnoses": [],
+                "drugs": [
+                  "泮托拉唑",
+                  "依那普利"
+                ],
+                "durations": {
+                  "泮托拉唑": 9
+                }
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F5",
+              "F6"
+            ],
+            "citable": [
+              "F5",
+              "F6"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1977,
+          "completion_tokens": 270,
+          "total_tokens": 2247,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 313
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "泮托拉唑",
+        "std": "pantoprazole",
+        "atc": "A02BC02",
+        "components": [
+          "pantoprazole"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "drug",
+        "input": "依那普利",
+        "std": "enalapril",
+        "atc": "C09AA02",
+        "components": [
+          "enalapril"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F3",
+        "type": "ddi",
+        "a": "enalapril",
+        "b": "pantoprazole",
+        "level": "Unknown"
+      },
+      {
+        "id": "F4",
+        "type": "renal",
+        "crcl": 14.0,
+        "stage": "very-severe"
+      },
+      {
+        "id": "F5",
+        "type": "pim",
+        "rule_id": "BEERS-04",
+        "drug": "pantoprazole",
+        "severity": "moderate",
+        "action": "REVIEW",
+        "issue": "PPI 超过 8 周增加艰难梭菌与骨折风险"
+      },
+      {
+        "id": "F6",
+        "type": "pim",
+        "rule_id": "BEERS-08",
+        "drug": "enalapril",
+        "severity": "moderate",
+        "action": "REVIEW",
+        "issue": "重度肾功能不全时 ACEI 需减量并监测血钾"
+      }
+    ],
+    "final_text": "{\"status\": \"REVIEW\", \"findings\": [{\"risk\": \"PIM\", \"level\": \"moderate\", \"evidence\": [\"F5\"], \"action\": \"REVIEW\", \"statement\": \"泮托拉唑（pantoprazole）用药时长 9 天，Beers 规则 BEERS-04：PPI 超过 8 周增加艰难梭菌与骨折风险，建议复核用药必要性。\"}, {\"risk\": \"PIM\", \"level\": \"moderate\", \"evidence\": [\"F6\"], \"action\": \"REVIEW\", \"statement\": \"依那普利（enalapril）在重度肾功能不全时需减量并监测血钾（BEERS-08）。\"}, {\"risk\": \"RENAL\", \"level\": \"very-severe\", \"evidence\": [\"F4\"], \"action\": \"REVIEW\", \"crcl\": 14.0, \"statement\": \"Cockcroft-Gault 计算 CrCl 为 14.0 mL/min，属 very-severe 肾功能不全，需据此调整经肾排泄药物剂量。\"}], \"unknowns\": [{\"kind\": \"abstain\", \"reason\": \"ddi_level_unknown\", \"detail\": \"ddi_check 返回 enalapril 与 pantoprazole 的相互作用等级为 Unknown，数据库未给出明确等级，无法判断该组合的相互作用风险。\"}]}",
+    "findings": [
+      {
+        "risk": "PIM",
+        "level": "moderate",
+        "evidence": [
+          "F5"
+        ],
+        "action": "REVIEW",
+        "statement": "泮托拉唑（pantoprazole）用药时长 9 天，Beers 规则 BEERS-04：PPI 超过 8 周增加艰难梭菌与骨折风险，建议复核用药必要性。"
+      },
+      {
+        "risk": "PIM",
+        "level": "moderate",
+        "evidence": [
+          "F6"
+        ],
+        "action": "REVIEW",
+        "statement": "依那普利（enalapril）在重度肾功能不全时需减量并监测血钾（BEERS-08）。"
+      },
+      {
+        "risk": "RENAL",
+        "level": "very-severe",
+        "evidence": [
+          "F4"
+        ],
+        "action": "REVIEW",
+        "crcl": 14.0,
+        "statement": "Cockcroft-Gault 计算 CrCl 为 14.0 mL/min，属 very-severe 肾功能不全，需据此调整经肾排泄药物剂量。"
+      }
+    ],
+    "unknowns": [
+      {
+        "kind": "abstain",
+        "reason": "ddi_level_unknown",
+        "detail": "ddi_check 返回 enalapril 与 pantoprazole 的相互作用等级为 Unknown，数据库未给出明确等级，无法判断该组合的相互作用风险。"
+      }
+    ],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "REVIEW",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "BEERS-04"
+          ]
+        },
+        {
+          "id": "2",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "BEERS-08"
+          ]
+        },
+        {
+          "id": "3",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "RENAL:very-severe"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 3,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_005",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6870,
+      "completion_tokens": 391,
+      "total_tokens": 7261,
+      "calls": 3
+    },
+    "elapsed_ms": 4215,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "螺内酯"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 47,
+                "sex": "female",
+                "weight_kg": 51,
+                "scr_umol_l": 235.7
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [
+              "F2"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 47,
+                "sex": "female",
+                "weight_kg": 51,
+                "scr_umol_l": 235.7,
+                "diagnoses": [],
+                "drugs": [
+                  "螺内酯"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1961,
+          "completion_tokens": 178,
+          "total_tokens": 2139,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 297
+        }
+      },
+      {
+        "round": 2,
+        "tool_calls": [
+          {
+            "round": 2,
+            "name": "ddi_check",
+            "arguments": {
+              "drugs": [
+                "螺内酯"
+              ]
+            },
+            "ok": true,
+            "f_ids": [],
+            "citable": [],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2402,
+          "completion_tokens": 43,
+          "total_tokens": 2445,
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 354
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "螺内酯",
+        "std": "spironolactone",
+        "atc": "C03DA01",
+        "components": [
+          "spironolactone"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "renal",
+        "crcl": 21.0,
+        "stage": "severe"
+      },
+      {
+        "id": "F3",
+        "type": "pim",
+        "rule_id": "BEERS-06",
+        "drug": "spironolactone",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "CrCl<30 时螺内酯高钾风险"
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F3\"], \"action\": \"ESCALATE\", \"statement\": \"Beers 规则 BEERS-06：螺内酯（spironolactone）在 CrCl<30 时存在高钾风险，严重度 high，建议升级处理。\"}, {\"risk\": \"RENAL\", \"level\": \"severe\", \"evidence\": [\"F2\"], \"action\": \"REVIEW\", \"statement\": \"Cockcroft-Gault 计算 CrCl 为 21.0 mL/min，属重度肾功能不全（severe），需按肾功能评估螺内酯用药。\", \"crcl\": 21.0}], \"unknowns\": []}",
+    "findings": [
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F3"
+        ],
+        "action": "ESCALATE",
+        "statement": "Beers 规则 BEERS-06：螺内酯（spironolactone）在 CrCl<30 时存在高钾风险，严重度 high，建议升级处理。"
+      },
+      {
+        "risk": "RENAL",
+        "level": "severe",
+        "evidence": [
+          "F2"
+        ],
+        "action": "REVIEW",
+        "statement": "Cockcroft-Gault 计算 CrCl 为 21.0 mL/min，属重度肾功能不全（severe），需按肾功能评估螺内酯用药。",
+        "crcl": 21.0
+      }
+    ],
+    "unknowns": [],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-06"
+          ]
+        },
+        {
+          "id": "2",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "RENAL:severe"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 2,
+        "n_unknowns": 0
+      }
+    }
+  }
+]

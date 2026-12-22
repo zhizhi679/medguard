@@ -1,0 +1,12 @@
+{
+  "age": 75,
+  "sex": "male",
+  "weight_kg": 60,
+  "scr_umol_l": 46.5,
+  "diagnoses": [],
+  "drugs": [
+    "ribociclib",
+    "telaprevir"
+  ],
+  "durations": {}
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "case_057",
+  "category": "positive",
+  "patient": {
+    "age": 72,
+    "sex": "male",
+    "weight_kg": 74,
+    "scr_umol_l": 90.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "iodixanol",
+    "sirolimus"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "iodixanol",
+        "b": "sirolimus",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1678/DDInter958"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 iodixanol + sirolimus"
+}

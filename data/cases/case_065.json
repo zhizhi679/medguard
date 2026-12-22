@@ -1,0 +1,29 @@
+{
+  "case_id": "case_065",
+  "category": "positive",
+  "patient": {
+    "age": 72,
+    "sex": "female",
+    "weight_kg": 89,
+    "scr_umol_l": 91.5,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "anagrelide",
+    "doxorubicin"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "anagrelide",
+        "b": "doxorubicin",
+        "level": "Major",
+        "source_id": "DDInter:DDInter93/DDInter596"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 anagrelide + doxorubicin"
+}

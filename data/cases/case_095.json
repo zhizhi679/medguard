@@ -1,0 +1,21 @@
+{
+  "case_id": "case_095",
+  "category": "distractor",
+  "patient": {
+    "age": 78,
+    "sex": "male",
+    "weight_kg": 78,
+    "scr_umol_l": 60.0,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "阿托伐他汀"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "阿托伐他汀 不在任何规则覆盖内，不应触发"
+}

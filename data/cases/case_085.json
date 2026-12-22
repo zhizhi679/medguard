@@ -1,0 +1,21 @@
+{
+  "case_id": "case_085",
+  "category": "distractor",
+  "patient": {
+    "age": 71,
+    "sex": "male",
+    "weight_kg": 81,
+    "scr_umol_l": 77.1,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "泼尼松"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "泼尼松 属联用规则药物，但未与联用搭档同用，不应触发"
+}

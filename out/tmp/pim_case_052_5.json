@@ -1,0 +1,12 @@
+{
+  "age": 67,
+  "sex": "female",
+  "weight_kg": 71,
+  "scr_umol_l": 54.1,
+  "diagnoses": [],
+  "drugs": [
+    "bivalirudin",
+    "inotersen"
+  ],
+  "durations": {}
+}

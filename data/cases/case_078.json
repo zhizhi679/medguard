@@ -1,0 +1,29 @@
+{
+  "case_id": "case_078",
+  "category": "positive",
+  "patient": {
+    "age": 79,
+    "sex": "female",
+    "weight_kg": 66,
+    "scr_umol_l": 38.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "methylphenidate",
+    "ozanimod"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "methylphenidate",
+        "b": "ozanimod",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1189/DDInter1376"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 methylphenidate + ozanimod"
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "case_175",
+  "category": "missing",
+  "patient": {
+    "age": 68,
+    "sex": "female",
+    "weight_kg": 65,
+    "scr_umol_l": 44.8,
+    "diagnoses": []
+  },
+  "drugs": [
+    "奥美拉唑"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": [
+      "duration_weeks:omeprazole"
+    ]
+  },
+  "note": "故意不提供 durations，PPI 用药时长未知"
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "case_052",
+  "category": "positive",
+  "patient": {
+    "age": 67,
+    "sex": "female",
+    "weight_kg": 71,
+    "scr_umol_l": 54.1,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "bivalirudin",
+    "inotersen"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "bivalirudin",
+        "b": "inotersen",
+        "level": "Major",
+        "source_id": "DDInter:DDInter217/DDInter926"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 bivalirudin + inotersen"
+}

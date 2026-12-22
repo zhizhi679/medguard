@@ -1,0 +1,12 @@
+{
+  "age": 71,
+  "sex": "female",
+  "weight_kg": 55,
+  "scr_umol_l": 38.8,
+  "diagnoses": [],
+  "drugs": [
+    "desipramine",
+    "nilotinib"
+  ],
+  "durations": {}
+}

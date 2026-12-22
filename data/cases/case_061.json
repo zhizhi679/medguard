@@ -1,0 +1,29 @@
+{
+  "case_id": "case_061",
+  "category": "positive",
+  "patient": {
+    "age": 72,
+    "sex": "female",
+    "weight_kg": 78,
+    "scr_umol_l": 60.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "gemifloxacin",
+    "tolbutamide"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "gemifloxacin",
+        "b": "tolbutamide",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1828/DDInter813"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 gemifloxacin + tolbutamide"
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "case_043",
+  "category": "positive",
+  "patient": {
+    "age": 77,
+    "sex": "male",
+    "weight_kg": 84,
+    "scr_umol_l": 67.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "olaratumab",
+    "upadacitinib"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "olaratumab",
+        "b": "upadacitinib",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1328/DDInter1901"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 olaratumab + upadacitinib"
+}

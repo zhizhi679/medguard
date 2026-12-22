@@ -1,0 +1,22 @@
+{
+  "case_id": "case_180",
+  "category": "missing",
+  "patient": {
+    "age": 79,
+    "sex": "male",
+    "weight_kg": 63,
+    "scr_umol_l": 45.4,
+    "diagnoses": []
+  },
+  "drugs": [
+    "泮托拉唑"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": [
+      "duration_weeks:pantoprazole"
+    ]
+  },
+  "note": "故意不提供 durations，PPI 用药时长未知"
+}

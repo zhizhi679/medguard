@@ -1,0 +1,11 @@
+{
+  "age": 74,
+  "sex": "male",
+  "weight_kg": 50,
+  "scr_umol_l": 54.8,
+  "diagnoses": [],
+  "drugs": [
+    "螺内酯"
+  ],
+  "durations": {}
+}

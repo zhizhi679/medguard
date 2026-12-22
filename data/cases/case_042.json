@@ -1,0 +1,29 @@
+{
+  "case_id": "case_042",
+  "category": "positive",
+  "patient": {
+    "age": 69,
+    "sex": "male",
+    "weight_kg": 71,
+    "scr_umol_l": 60.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "guanfacine",
+    "lorlatinib"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "guanfacine",
+        "b": "lorlatinib",
+        "level": "Major",
+        "source_id": "DDInter:DDInter847/DDInter1094"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 guanfacine + lorlatinib"
+}

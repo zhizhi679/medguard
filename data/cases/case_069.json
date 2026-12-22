@@ -1,0 +1,29 @@
+{
+  "case_id": "case_069",
+  "category": "positive",
+  "patient": {
+    "age": 65,
+    "sex": "female",
+    "weight_kg": 75,
+    "scr_umol_l": 97.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "opium",
+    "tranylcypromine"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "opium",
+        "b": "tranylcypromine",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1845/DDInter1344"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 opium + tranylcypromine"
+}

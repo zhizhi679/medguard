@@ -1,0 +1,29 @@
+{
+  "case_id": "case_060",
+  "category": "positive",
+  "patient": {
+    "age": 80,
+    "sex": "female",
+    "weight_kg": 61,
+    "scr_umol_l": 35.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "bosutinib",
+    "lomitapide"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "bosutinib",
+        "b": "lomitapide",
+        "level": "Major",
+        "source_id": "DDInter:DDInter224/DDInter1085"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 bosutinib + lomitapide"
+}

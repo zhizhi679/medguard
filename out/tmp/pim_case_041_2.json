@@ -1,0 +1,12 @@
+{
+  "age": 75,
+  "sex": "female",
+  "weight_kg": 89,
+  "scr_umol_l": 77.4,
+  "diagnoses": [],
+  "drugs": [
+    "midostaurin",
+    "ozanimod"
+  ],
+  "durations": {}
+}

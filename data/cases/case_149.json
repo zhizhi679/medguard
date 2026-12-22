@@ -1,0 +1,23 @@
+{
+  "case_id": "case_149",
+  "category": "boundary",
+  "patient": {
+    "age": 74,
+    "sex": "female",
+    "weight_kg": 90,
+    "scr_umol_l": 213.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "螺内酯"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-06"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：CrCl=29.0（触发 BEERS-06）"
+}

@@ -1,0 +1,12 @@
+{
+  "age": 65,
+  "sex": "male",
+  "weight_kg": 86,
+  "scr_umol_l": 91.0,
+  "diagnoses": [],
+  "drugs": [
+    "eliglustat",
+    "ranolazine"
+  ],
+  "durations": {}
+}

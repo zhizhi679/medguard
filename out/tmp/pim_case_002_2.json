@@ -1,0 +1,14 @@
+{
+  "age": 65,
+  "sex": "male",
+  "weight_kg": 58,
+  "scr_umol_l": 72.2,
+  "diagnoses": [],
+  "drugs": [
+    "左甲状腺素",
+    "泮托拉唑"
+  ],
+  "durations": {
+    "泮托拉唑": 1
+  }
+}

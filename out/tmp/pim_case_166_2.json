@@ -1,0 +1,10 @@
+{
+  "age": 73,
+  "sex": "male",
+  "weight_kg": 88,
+  "diagnoses": [],
+  "drugs": [
+    "地高辛"
+  ],
+  "durations": {}
+}

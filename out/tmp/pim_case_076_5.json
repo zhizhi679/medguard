@@ -1,0 +1,12 @@
+{
+  "age": 69,
+  "sex": "female",
+  "weight_kg": 56,
+  "scr_umol_l": 65.9,
+  "diagnoses": [],
+  "drugs": [
+    "buprenorphine",
+    "siponimod"
+  ],
+  "durations": {}
+}

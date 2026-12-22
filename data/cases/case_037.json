@@ -1,0 +1,39 @@
+{
+  "case_id": "case_037",
+  "category": "positive",
+  "patient": {
+    "age": 78,
+    "sex": "male",
+    "weight_kg": 56,
+    "scr_umol_l": 39.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "依那普利",
+    "螺内酯",
+    "布洛芬"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-03",
+      "BEERS-11"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "enalapril",
+        "b": "ibuprofen",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter638/DDInter900"
+      },
+      {
+        "a": "ibuprofen",
+        "b": "spironolactone",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter1707/DDInter900"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-03 年龄规则；命中 BEERS-11 联用规则；含 Moderate 相互作用 enalapril + ibuprofen；含 Moderate 相互作用 ibuprofen + spironolactone"
+}

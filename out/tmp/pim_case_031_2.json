@@ -1,0 +1,14 @@
+{
+  "age": 69,
+  "sex": "female",
+  "weight_kg": 52,
+  "scr_umol_l": 58.4,
+  "diagnoses": [],
+  "drugs": [
+    "依那普利",
+    "螺内酯",
+    "塞来昔布",
+    "呋塞米"
+  ],
+  "durations": {}
+}

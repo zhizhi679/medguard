@@ -1,0 +1,12 @@
+{
+  "age": 69,
+  "sex": "male",
+  "weight_kg": 71,
+  "scr_umol_l": 60.7,
+  "diagnoses": [],
+  "drugs": [
+    "guanfacine",
+    "lorlatinib"
+  ],
+  "durations": {}
+}

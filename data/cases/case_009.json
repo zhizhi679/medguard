@@ -1,0 +1,34 @@
+{
+  "case_id": "case_009",
+  "category": "positive",
+  "patient": {
+    "age": 72,
+    "sex": "male",
+    "weight_kg": 74,
+    "scr_umol_l": 280.8,
+    "diagnoses": [],
+    "durations": {
+      "奥美拉唑": 28
+    }
+  },
+  "drugs": [
+    "奥美拉唑",
+    "二甲双胍"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-04",
+      "BEERS-05"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "metformin",
+        "b": "omeprazole",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter1164/DDInter1340"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-04 用药时长规则；命中 BEERS-05 肾功能规则；含 Unknown 相互作用 metformin + omeprazole"
+}

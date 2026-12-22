@@ -1,0 +1,13 @@
+{
+  "age": 69,
+  "sex": "male",
+  "weight_kg": 86,
+  "scr_umol_l": 97.4,
+  "diagnoses": [],
+  "drugs": [
+    "奥美拉唑"
+  ],
+  "durations": {
+    "奥美拉唑": 8
+  }
+}

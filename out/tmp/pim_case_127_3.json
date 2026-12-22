@@ -1,0 +1,11 @@
+{
+  "age": 64,
+  "sex": "male",
+  "weight_kg": 78,
+  "scr_umol_l": 85.5,
+  "diagnoses": [],
+  "drugs": [
+    "格列美脲"
+  ],
+  "durations": {}
+}

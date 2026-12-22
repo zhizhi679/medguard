@@ -1,0 +1,21 @@
+{
+  "case_id": "case_115",
+  "category": "distractor",
+  "patient": {
+    "age": 79,
+    "sex": "male",
+    "weight_kg": 48,
+    "scr_umol_l": 34.6,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "瑞舒伐他汀"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "瑞舒伐他汀 不在任何规则覆盖内，不应触发"
+}

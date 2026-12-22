@@ -1,0 +1,60 @@
+{
+  "case_id": "case_029",
+  "category": "positive",
+  "patient": {
+    "age": 73,
+    "sex": "female",
+    "weight_kg": 53,
+    "scr_umol_l": 36.3,
+    "diagnoses": [],
+    "durations": {
+      "泮托拉唑": 4
+    }
+  },
+  "drugs": [
+    "左甲状腺素",
+    "泮托拉唑",
+    "依那普利",
+    "螺内酯"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-11",
+      "BEERS-12"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "levothyroxine",
+        "b": "pantoprazole",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter1388/DDInter1064"
+      },
+      {
+        "a": "enalapril",
+        "b": "levothyroxine",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter1064/DDInter638"
+      },
+      {
+        "a": "levothyroxine",
+        "b": "spironolactone",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter1707/DDInter1064"
+      },
+      {
+        "a": "enalapril",
+        "b": "pantoprazole",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter1388/DDInter638"
+      },
+      {
+        "a": "pantoprazole",
+        "b": "spironolactone",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter1388/DDInter1707"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-11 联用规则；命中 BEERS-12 联用规则；含 Moderate 相互作用 levothyroxine + pantoprazole；含 Unknown 相互作用 enalapril + levothyroxine；含 Unknown 相互作用 levothyroxine + spironolactone；含 Unknown 相互作用 enalapril + pantoprazole；含 Unknown 相互作用 pantoprazole + spironolactone"
+}

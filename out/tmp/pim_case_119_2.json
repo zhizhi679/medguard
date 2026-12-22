@@ -1,0 +1,11 @@
+{
+  "age": 72,
+  "sex": "female",
+  "weight_kg": 52,
+  "scr_umol_l": 43.4,
+  "diagnoses": [],
+  "drugs": [
+    "缬沙坦"
+  ],
+  "durations": {}
+}

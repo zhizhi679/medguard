@@ -1,0 +1,12 @@
+{
+  "age": 77,
+  "sex": "male",
+  "weight_kg": 57,
+  "scr_umol_l": 61.2,
+  "diagnoses": [],
+  "drugs": [
+    "地西泮",
+    "格列吡嗪"
+  ],
+  "durations": {}
+}

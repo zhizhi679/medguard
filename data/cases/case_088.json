@@ -1,0 +1,23 @@
+{
+  "case_id": "case_088",
+  "category": "distractor",
+  "patient": {
+    "age": 82,
+    "sex": "male",
+    "weight_kg": 64,
+    "scr_umol_l": 43.4,
+    "diagnoses": [],
+    "durations": {
+      "泮托拉唑": 7
+    }
+  },
+  "drugs": [
+    "泮托拉唑"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "PPI 用药 7 周未超 8 周，不应触发"
+}

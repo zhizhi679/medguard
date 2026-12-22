@@ -1,0 +1,14 @@
+{
+  "age": 77,
+  "sex": "male",
+  "weight_kg": 75,
+  "scr_umol_l": 341.2,
+  "diagnoses": [],
+  "drugs": [
+    "地高辛",
+    "奥美拉唑"
+  ],
+  "durations": {
+    "奥美拉唑": 12
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "age": 73,
+  "sex": "female",
+  "weight_kg": 65,
+  "scr_umol_l": 62.3,
+  "diagnoses": [],
+  "drugs": [
+    "dronedarone",
+    "orciprenaline"
+  ],
+  "durations": {}
+}

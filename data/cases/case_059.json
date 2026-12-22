@@ -1,0 +1,29 @@
+{
+  "case_id": "case_059",
+  "category": "positive",
+  "patient": {
+    "age": 78,
+    "sex": "female",
+    "weight_kg": 55,
+    "scr_umol_l": 33.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "mifepristone",
+    "tamoxifen"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "mifepristone",
+        "b": "tamoxifen",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1744/DDInter1215"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 mifepristone + tamoxifen"
+}

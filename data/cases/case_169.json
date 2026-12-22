@@ -1,0 +1,22 @@
+{
+  "case_id": "case_169",
+  "category": "missing",
+  "patient": {
+    "age": 80,
+    "sex": "female",
+    "weight_kg": 85,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "地高辛"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": [
+      "scr_umol_l"
+    ]
+  },
+  "note": "故意缺 scr_umol_l，肾功能无法评估"
+}

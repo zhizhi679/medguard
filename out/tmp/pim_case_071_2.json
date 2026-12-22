@@ -1,0 +1,12 @@
+{
+  "age": 72,
+  "sex": "female",
+  "weight_kg": 59,
+  "scr_umol_l": 54.4,
+  "diagnoses": [],
+  "drugs": [
+    "floxuridine",
+    "leflunomide"
+  ],
+  "durations": {}
+}

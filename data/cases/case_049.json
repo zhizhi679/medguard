@@ -1,0 +1,29 @@
+{
+  "case_id": "case_049",
+  "category": "positive",
+  "patient": {
+    "age": 75,
+    "sex": "male",
+    "weight_kg": 60,
+    "scr_umol_l": 46.5,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "ribociclib",
+    "telaprevir"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "ribociclib",
+        "b": "telaprevir",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1755/DDInter1588"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 ribociclib + telaprevir"
+}

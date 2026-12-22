@@ -1,0 +1,15 @@
+{
+  "age": 68,
+  "sex": "male",
+  "weight_kg": 74,
+  "scr_umol_l": 69.6,
+  "diagnoses": [],
+  "drugs": [
+    "格列吡嗪",
+    "左甲状腺素",
+    "泮托拉唑"
+  ],
+  "durations": {
+    "泮托拉唑": 5
+  }
+}

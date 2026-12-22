@@ -1,0 +1,29 @@
+{
+  "case_id": "case_056",
+  "category": "positive",
+  "patient": {
+    "age": 70,
+    "sex": "female",
+    "weight_kg": 48,
+    "scr_umol_l": 36.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "eliglustat",
+    "phenobarbital"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "eliglustat",
+        "b": "phenobarbital",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1442/DDInter629"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 eliglustat + phenobarbital"
+}

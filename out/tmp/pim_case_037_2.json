@@ -1,0 +1,13 @@
+{
+  "age": 78,
+  "sex": "male",
+  "weight_kg": 56,
+  "scr_umol_l": 39.8,
+  "diagnoses": [],
+  "drugs": [
+    "依那普利",
+    "螺内酯",
+    "布洛芬"
+  ],
+  "durations": {}
+}

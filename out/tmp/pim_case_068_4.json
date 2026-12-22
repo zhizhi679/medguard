@@ -1,0 +1,12 @@
+{
+  "age": 71,
+  "sex": "female",
+  "weight_kg": 69,
+  "scr_umol_l": 45.6,
+  "diagnoses": [],
+  "drugs": [
+    "nabumetone",
+    "ramucirumab"
+  ],
+  "durations": {}
+}

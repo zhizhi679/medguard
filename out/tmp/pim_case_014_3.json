@@ -1,0 +1,14 @@
+{
+  "age": 74,
+  "sex": "female",
+  "weight_kg": 55,
+  "scr_umol_l": 42.6,
+  "diagnoses": [],
+  "drugs": [
+    "左甲状腺素",
+    "泮托拉唑"
+  ],
+  "durations": {
+    "泮托拉唑": 2
+  }
+}

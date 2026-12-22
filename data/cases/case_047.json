@@ -1,0 +1,29 @@
+{
+  "case_id": "case_047",
+  "category": "positive",
+  "patient": {
+    "age": 71,
+    "sex": "female",
+    "weight_kg": 55,
+    "scr_umol_l": 38.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "desipramine",
+    "nilotinib"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "desipramine",
+        "b": "nilotinib",
+        "level": "Major",
+        "source_id": "DDInter:DDInter504/DDInter1293"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 desipramine + nilotinib"
+}

@@ -1,0 +1,11 @@
+{
+  "age": 72,
+  "sex": "male",
+  "weight_kg": 49,
+  "scr_umol_l": 62.0,
+  "diagnoses": [],
+  "drugs": [
+    "塞来昔布"
+  ],
+  "durations": {}
+}

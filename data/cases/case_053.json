@@ -1,0 +1,29 @@
+{
+  "case_id": "case_053",
+  "category": "positive",
+  "patient": {
+    "age": 71,
+    "sex": "female",
+    "weight_kg": 76,
+    "scr_umol_l": 64.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "talazoparib",
+    "verapamil"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "talazoparib",
+        "b": "verapamil",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1928/DDInter1742"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 talazoparib + verapamil"
+}

@@ -1,0 +1,11 @@
+{
+  "age": 79,
+  "sex": "female",
+  "weight_kg": 55,
+  "scr_umol_l": 166.7,
+  "diagnoses": [],
+  "drugs": [
+    "地高辛"
+  ],
+  "durations": {}
+}

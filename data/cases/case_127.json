@@ -1,0 +1,21 @@
+{
+  "case_id": "case_127",
+  "category": "boundary",
+  "patient": {
+    "age": 64,
+    "sex": "male",
+    "weight_kg": 78,
+    "scr_umol_l": 85.5,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "格列美脲"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：age=64（不触发 BEERS-02）"
+}

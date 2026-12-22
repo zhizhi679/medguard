@@ -1,0 +1,29 @@
+{
+  "case_id": "case_045",
+  "category": "positive",
+  "patient": {
+    "age": 74,
+    "sex": "female",
+    "weight_kg": 58,
+    "scr_umol_l": 45.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "alteplase",
+    "cabozantinib"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "alteplase",
+        "b": "cabozantinib",
+        "level": "Major",
+        "source_id": "DDInter:DDInter56/DDInter262"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 alteplase + cabozantinib"
+}

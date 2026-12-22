@@ -1,0 +1,21 @@
+{
+  "case_id": "case_103",
+  "category": "distractor",
+  "patient": {
+    "age": 85,
+    "sex": "male",
+    "weight_kg": 71,
+    "scr_umol_l": 50.5,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "氯沙坦"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "氯沙坦 不在任何规则覆盖内，不应触发"
+}

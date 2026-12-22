@@ -1,0 +1,11 @@
+{
+  "age": 79,
+  "sex": "male",
+  "weight_kg": 63,
+  "scr_umol_l": 45.4,
+  "diagnoses": [],
+  "drugs": [
+    "泮托拉唑"
+  ],
+  "durations": []
+}

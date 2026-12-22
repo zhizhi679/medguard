@@ -1,0 +1,21 @@
+{
+  "case_id": "case_093",
+  "category": "distractor",
+  "patient": {
+    "age": 78,
+    "sex": "female",
+    "weight_kg": 51,
+    "scr_umol_l": 39.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "呋塞米"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "呋塞米 属联用规则药物，但未与联用搭档同用，不应触发"
+}

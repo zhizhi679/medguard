@@ -1,0 +1,23 @@
+{
+  "case_id": "case_126",
+  "category": "boundary",
+  "patient": {
+    "age": 65,
+    "sex": "female",
+    "weight_kg": 83,
+    "scr_umol_l": 66.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "阿普唑仑"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-01"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：age=65（触发 BEERS-01）"
+}

@@ -1,0 +1,34 @@
+{
+  "status": "REVIEW",
+  "findings": [
+    {
+      "risk": "DDI",
+      "level": "Major",
+      "evidence": ["F99"],
+      "action": "停药。",
+      "statement": "引用了不存在的事实。"
+    },
+    {
+      "risk": "DDI",
+      "level": "Major",
+      "evidence": [],
+      "action": "停药。",
+      "statement": "没有任何依据。"
+    },
+    {
+      "risk": "DDI",
+      "level": "Major",
+      "evidence": ["DDInter:DDInter1951/DDInter20"],
+      "action": "停药。",
+      "statement": "直接引用了数据库编号。"
+    },
+    {
+      "risk": "DDI",
+      "level": "Major",
+      "evidence": ["F2"],
+      "action": "停药。",
+      "statement": "DDI 结论引用了肾功能事实。"
+    }
+  ],
+  "unknowns": []
+}

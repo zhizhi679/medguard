@@ -1,0 +1,21 @@
+{
+  "case_id": "case_102",
+  "category": "distractor",
+  "patient": {
+    "age": 71,
+    "sex": "male",
+    "weight_kg": 78,
+    "scr_umol_l": 101.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "地高辛"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "CrCl 约 45，未达 30，不应触发"
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "case_077",
+  "category": "positive",
+  "patient": {
+    "age": 73,
+    "sex": "female",
+    "weight_kg": 65,
+    "scr_umol_l": 62.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "dronedarone",
+    "orciprenaline"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "dronedarone",
+        "b": "orciprenaline",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1346/DDInter602"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 dronedarone + orciprenaline"
+}

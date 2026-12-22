@@ -1,0 +1,8 @@
+{
+  "case_id": "case_007",
+  "facts": [
+    {"id": "F1", "type": "ddi", "a": "warfarin", "b": "acetylsalicylic acid", "level": "Major", "source_id": "DDInter:DDInter1951/DDInter20"},
+    {"id": "F2", "type": "renal", "name": "eGFR", "egfr": 38, "unit": "mL/min/1.73m2", "source_id": "LAB:2026-12-16-0007"},
+    {"id": "F3", "type": "patient", "name": "年龄", "age": 72}
+  ]
+}

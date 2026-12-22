@@ -1,0 +1,23 @@
+{
+  "case_id": "case_108",
+  "category": "distractor",
+  "patient": {
+    "age": 84,
+    "sex": "female",
+    "weight_kg": 67,
+    "scr_umol_l": 49.6,
+    "diagnoses": [],
+    "durations": {
+      "奥美拉唑": 5
+    }
+  },
+  "drugs": [
+    "奥美拉唑"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "PPI 用药 5 周未超 8 周，不应触发"
+}

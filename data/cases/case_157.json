@@ -1,0 +1,23 @@
+{
+  "case_id": "case_157",
+  "category": "boundary",
+  "patient": {
+    "age": 66,
+    "sex": "male",
+    "weight_kg": 49,
+    "scr_umol_l": 63.6,
+    "diagnoses": [],
+    "durations": {
+      "泮托拉唑": 8
+    }
+  },
+  "drugs": [
+    "泮托拉唑"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：泮托拉唑 用药 8 周（不触发 BEERS-04）"
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "case_109",
+  "category": "distractor",
+  "patient": {
+    "age": 68,
+    "sex": "female",
+    "weight_kg": 59,
+    "scr_umol_l": 41.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "左甲状腺素"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "左甲状腺素 属联用规则药物，但未与联用搭档同用，不应触发"
+}

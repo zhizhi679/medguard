@@ -1,0 +1,21 @@
+{
+  "status": "REVIEW",
+  "findings": [
+    {
+      "risk": "DDI",
+      "level": "Minor",
+      "evidence": ["F1"],
+      "action": "评估出血风险。",
+      "statement": "华法林与阿司匹林联用风险较低。"
+    },
+    {
+      "risk": "RENAL",
+      "level": "N/A",
+      "evidence": ["F2"],
+      "action": "按肾功能调整剂量。",
+      "egfr": 55,
+      "statement": "患者 eGFR 为 55，肾功能中度下降。"
+    }
+  ],
+  "unknowns": []
+}

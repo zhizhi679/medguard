@@ -1,0 +1,21 @@
+{
+  "case_id": "case_087",
+  "category": "distractor",
+  "patient": {
+    "age": 79,
+    "sex": "male",
+    "weight_kg": 55,
+    "scr_umol_l": 62.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "胺碘酮"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "胺碘酮 不在任何规则覆盖内，不应触发"
+}

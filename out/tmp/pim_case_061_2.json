@@ -1,0 +1,12 @@
+{
+  "age": 72,
+  "sex": "female",
+  "weight_kg": 78,
+  "scr_umol_l": 60.8,
+  "diagnoses": [],
+  "drugs": [
+    "gemifloxacin",
+    "tolbutamide"
+  ],
+  "durations": {}
+}

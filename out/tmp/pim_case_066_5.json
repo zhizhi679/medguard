@@ -1,0 +1,12 @@
+{
+  "age": 71,
+  "sex": "male",
+  "weight_kg": 71,
+  "scr_umol_l": 69.9,
+  "diagnoses": [],
+  "drugs": [
+    "iodixanol",
+    "methotrexate"
+  ],
+  "durations": {}
+}

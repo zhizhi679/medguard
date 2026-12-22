@@ -1,0 +1,25 @@
+{
+  "case_id": "case_152",
+  "category": "boundary",
+  "patient": {
+    "age": 72,
+    "sex": "female",
+    "weight_kg": 49,
+    "scr_umol_l": 45.8,
+    "diagnoses": [],
+    "durations": {
+      "奥美拉唑": 9
+    }
+  },
+  "drugs": [
+    "奥美拉唑"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-04"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：奥美拉唑 用药 9 周（触发 BEERS-04）"
+}

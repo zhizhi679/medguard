@@ -1,0 +1,29 @@
+{
+  "case_id": "case_068",
+  "category": "positive",
+  "patient": {
+    "age": 71,
+    "sex": "female",
+    "weight_kg": 69,
+    "scr_umol_l": 45.6,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "nabumetone",
+    "ramucirumab"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "nabumetone",
+        "b": "ramucirumab",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1254/DDInter1566"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 nabumetone + ramucirumab"
+}

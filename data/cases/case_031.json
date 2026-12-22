@@ -1,0 +1,46 @@
+{
+  "case_id": "case_031",
+  "category": "positive",
+  "patient": {
+    "age": 69,
+    "sex": "female",
+    "weight_kg": 52,
+    "scr_umol_l": 58.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "依那普利",
+    "螺内酯",
+    "塞来昔布",
+    "呋塞米"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-10",
+      "BEERS-11"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "celecoxib",
+        "b": "enalapril",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter336/DDInter638"
+      },
+      {
+        "a": "celecoxib",
+        "b": "spironolactone",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter1707/DDInter336"
+      },
+      {
+        "a": "celecoxib",
+        "b": "furosemide",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter336/DDInter790"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-10 联用规则；命中 BEERS-11 联用规则；含 Moderate 相互作用 celecoxib + enalapril；含 Moderate 相互作用 celecoxib + spironolactone；含 Moderate 相互作用 celecoxib + furosemide"
+}

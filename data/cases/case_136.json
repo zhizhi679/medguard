@@ -1,0 +1,23 @@
+{
+  "case_id": "case_136",
+  "category": "boundary",
+  "patient": {
+    "age": 65,
+    "sex": "male",
+    "weight_kg": 58,
+    "scr_umol_l": 53.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "地西泮"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-01"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：age=65（触发 BEERS-01）"
+}

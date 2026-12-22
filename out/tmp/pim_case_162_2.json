@@ -1,0 +1,10 @@
+{
+  "age": 80,
+  "sex": "female",
+  "weight_kg": 62,
+  "diagnoses": [],
+  "drugs": [
+    "螺内酯"
+  ],
+  "durations": {}
+}

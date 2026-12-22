@@ -1,0 +1,29 @@
+{
+  "case_id": "case_064",
+  "category": "positive",
+  "patient": {
+    "age": 75,
+    "sex": "male",
+    "weight_kg": 53,
+    "scr_umol_l": 61.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "deflazacort",
+    "desmopressin"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "deflazacort",
+        "b": "desmopressin",
+        "level": "Major",
+        "source_id": "DDInter:DDInter507/DDInter492"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 deflazacort + desmopressin"
+}

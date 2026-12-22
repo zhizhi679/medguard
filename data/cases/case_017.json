@@ -1,0 +1,32 @@
+{
+  "case_id": "case_017",
+  "category": "positive",
+  "patient": {
+    "age": 74,
+    "sex": "male",
+    "weight_kg": 81,
+    "scr_umol_l": 101.0,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "艾司唑仑",
+    "格列美脲"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-01",
+      "BEERS-02"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "estazolam",
+        "b": "glimepiride",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter825/DDInter677"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-01 年龄规则；命中 BEERS-02 年龄规则；含 Unknown 相互作用 estazolam + glimepiride"
+}

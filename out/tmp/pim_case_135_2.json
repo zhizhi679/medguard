@@ -1,0 +1,11 @@
+{
+  "age": 64,
+  "sex": "male",
+  "weight_kg": 58,
+  "scr_umol_l": 53.4,
+  "diagnoses": [],
+  "drugs": [
+    "地西泮"
+  ],
+  "durations": {}
+}

@@ -1,0 +1,12 @@
+{
+  "age": 77,
+  "sex": "male",
+  "weight_kg": 84,
+  "scr_umol_l": 67.7,
+  "diagnoses": [],
+  "drugs": [
+    "olaratumab",
+    "upadacitinib"
+  ],
+  "durations": {}
+}

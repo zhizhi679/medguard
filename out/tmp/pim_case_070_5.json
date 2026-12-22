@@ -1,0 +1,12 @@
+{
+  "age": 76,
+  "sex": "female",
+  "weight_kg": 69,
+  "scr_umol_l": 53.6,
+  "diagnoses": [],
+  "drugs": [
+    "clevidipine",
+    "siponimod"
+  ],
+  "durations": {}
+}

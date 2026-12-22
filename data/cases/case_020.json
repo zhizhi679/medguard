@@ -1,0 +1,23 @@
+{
+  "case_id": "case_020",
+  "category": "positive",
+  "patient": {
+    "age": 72,
+    "sex": "male",
+    "weight_kg": 47,
+    "scr_umol_l": 48.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "格列美脲"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-02"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "命中 BEERS-02 年龄规则"
+}

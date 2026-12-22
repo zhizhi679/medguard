@@ -1,0 +1,23 @@
+{
+  "case_id": "case_143",
+  "category": "boundary",
+  "patient": {
+    "age": 78,
+    "sex": "male",
+    "weight_kg": 45,
+    "scr_umol_l": 118.1,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "螺内酯"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-06"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：CrCl=29.0（触发 BEERS-06）"
+}

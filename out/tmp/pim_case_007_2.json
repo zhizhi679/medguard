@@ -1,0 +1,11 @@
+{
+  "age": 72,
+  "sex": "female",
+  "weight_kg": 50,
+  "scr_umol_l": 47.9,
+  "diagnoses": [],
+  "drugs": [
+    "阿普唑仑"
+  ],
+  "durations": {}
+}

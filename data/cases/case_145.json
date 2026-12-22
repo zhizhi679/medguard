@@ -1,0 +1,23 @@
+{
+  "case_id": "case_145",
+  "category": "boundary",
+  "patient": {
+    "age": 80,
+    "sex": "female",
+    "weight_kg": 89,
+    "scr_umol_l": 192.2,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "地高辛"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-07"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：CrCl=29.0（触发 BEERS-07）"
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "case_159",
+  "category": "boundary",
+  "patient": {
+    "age": 74,
+    "sex": "female",
+    "weight_kg": 83,
+    "scr_umol_l": 65.0,
+    "diagnoses": [],
+    "durations": {
+      "奥美拉唑": 8
+    }
+  },
+  "drugs": [
+    "奥美拉唑"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：奥美拉唑 用药 8 周（不触发 BEERS-04）"
+}

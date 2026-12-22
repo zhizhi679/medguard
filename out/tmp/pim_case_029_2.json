@@ -1,0 +1,16 @@
+{
+  "age": 73,
+  "sex": "female",
+  "weight_kg": 53,
+  "scr_umol_l": 36.3,
+  "diagnoses": [],
+  "drugs": [
+    "左甲状腺素",
+    "泮托拉唑",
+    "依那普利",
+    "螺内酯"
+  ],
+  "durations": {
+    "泮托拉唑": 4
+  }
+}

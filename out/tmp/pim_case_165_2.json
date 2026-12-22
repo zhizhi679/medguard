@@ -1,0 +1,10 @@
+{
+  "age": 72,
+  "sex": "male",
+  "weight_kg": 50,
+  "diagnoses": [],
+  "drugs": [
+    "螺内酯"
+  ],
+  "durations": {}
+}

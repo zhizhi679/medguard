@@ -1,0 +1,14 @@
+{
+  "age": 58,
+  "sex": "female",
+  "weight_kg": 62,
+  "scr_umol_l": 379.0,
+  "diagnoses": [],
+  "drugs": [
+    "泮托拉唑",
+    "依那普利"
+  ],
+  "durations": {
+    "泮托拉唑": 9
+  }
+}

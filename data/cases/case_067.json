@@ -1,0 +1,29 @@
+{
+  "case_id": "case_067",
+  "category": "positive",
+  "patient": {
+    "age": 75,
+    "sex": "female",
+    "weight_kg": 71,
+    "scr_umol_l": 76.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "abatacept",
+    "golimumab"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "abatacept",
+        "b": "golimumab",
+        "level": "Major",
+        "source_id": "DDInter:DDInter5/DDInter837"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 abatacept + golimumab"
+}

@@ -1,0 +1,12 @@
+{
+  "age": 72,
+  "sex": "female",
+  "weight_kg": 89,
+  "scr_umol_l": 91.5,
+  "diagnoses": [],
+  "drugs": [
+    "anagrelide",
+    "doxorubicin"
+  ],
+  "durations": {}
+}

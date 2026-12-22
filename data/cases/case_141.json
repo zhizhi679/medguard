@@ -1,0 +1,23 @@
+{
+  "case_id": "case_141",
+  "category": "boundary",
+  "patient": {
+    "age": 67,
+    "sex": "male",
+    "weight_kg": 80,
+    "scr_umol_l": 247.2,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "二甲双胍"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-05"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：CrCl=29.0（触发 BEERS-05）"
+}

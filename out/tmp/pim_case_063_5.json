@@ -1,0 +1,12 @@
+{
+  "age": 74,
+  "sex": "male",
+  "weight_kg": 62,
+  "scr_umol_l": 62.0,
+  "diagnoses": [],
+  "drugs": [
+    "cladribine",
+    "pentamidine"
+  ],
+  "durations": {}
+}

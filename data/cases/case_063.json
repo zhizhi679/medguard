@@ -1,0 +1,29 @@
+{
+  "case_id": "case_063",
+  "category": "positive",
+  "patient": {
+    "age": 74,
+    "sex": "male",
+    "weight_kg": 62,
+    "scr_umol_l": 62.0,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "cladribine",
+    "pentamidine"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "cladribine",
+        "b": "pentamidine",
+        "level": "Major",
+        "source_id": "DDInter:DDInter392/DDInter1420"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 cladribine + pentamidine"
+}

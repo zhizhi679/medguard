@@ -1,0 +1,11 @@
+{
+  "age": 79,
+  "sex": "male",
+  "weight_kg": 48,
+  "scr_umol_l": 34.6,
+  "diagnoses": [],
+  "drugs": [
+    "瑞舒伐他汀"
+  ],
+  "durations": {}
+}

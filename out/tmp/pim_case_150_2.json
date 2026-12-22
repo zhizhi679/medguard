@@ -1,0 +1,11 @@
+{
+  "age": 74,
+  "sex": "female",
+  "weight_kg": 90,
+  "scr_umol_l": 205.3,
+  "diagnoses": [],
+  "drugs": [
+    "螺内酯"
+  ],
+  "durations": {}
+}

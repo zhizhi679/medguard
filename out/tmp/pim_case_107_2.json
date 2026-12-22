@@ -1,0 +1,11 @@
+{
+  "age": 81,
+  "sex": "female",
+  "weight_kg": 75,
+  "scr_umol_l": 53.1,
+  "diagnoses": [],
+  "drugs": [
+    "美托洛尔"
+  ],
+  "durations": {}
+}

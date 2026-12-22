@@ -1,0 +1,23 @@
+{
+  "case_id": "case_015",
+  "category": "positive",
+  "patient": {
+    "age": 68,
+    "sex": "female",
+    "weight_kg": 85,
+    "scr_umol_l": 245.6,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "二甲双胍"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-05"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "命中 BEERS-05 肾功能规则"
+}

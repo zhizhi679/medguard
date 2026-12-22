@@ -1,0 +1,32 @@
+{
+  "case_id": "case_018",
+  "category": "positive",
+  "patient": {
+    "age": 69,
+    "sex": "female",
+    "weight_kg": 80,
+    "scr_umol_l": 84.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "布洛芬",
+    "泼尼松"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-03",
+      "BEERS-09"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "ibuprofen",
+        "b": "prednisone",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter1515/DDInter900"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-03 年龄规则；命中 BEERS-09 联用规则；含 Moderate 相互作用 ibuprofen + prednisone"
+}

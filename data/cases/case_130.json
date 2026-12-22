@@ -1,0 +1,23 @@
+{
+  "case_id": "case_130",
+  "category": "boundary",
+  "patient": {
+    "age": 65,
+    "sex": "female",
+    "weight_kg": 73,
+    "scr_umol_l": 72.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "格列吡嗪"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-02"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：age=65（触发 BEERS-02）"
+}

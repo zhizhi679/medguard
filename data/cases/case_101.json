@@ -1,0 +1,21 @@
+{
+  "case_id": "case_101",
+  "category": "distractor",
+  "patient": {
+    "age": 73,
+    "sex": "female",
+    "weight_kg": 83,
+    "scr_umol_l": 61.1,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "培哚普利"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "培哚普利 属联用规则药物，但未与联用搭档同用，不应触发"
+}

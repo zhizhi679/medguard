@@ -1,0 +1,13 @@
+{
+  "age": 74,
+  "sex": "female",
+  "weight_kg": 83,
+  "scr_umol_l": 65.0,
+  "diagnoses": [],
+  "drugs": [
+    "奥美拉唑"
+  ],
+  "durations": {
+    "奥美拉唑": 8
+  }
+}

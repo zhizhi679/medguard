@@ -1,0 +1,12 @@
+{
+  "age": 77,
+  "sex": "female",
+  "weight_kg": 71,
+  "scr_umol_l": 61.4,
+  "diagnoses": [],
+  "drugs": [
+    "efalizumab",
+    "leflunomide"
+  ],
+  "durations": {}
+}

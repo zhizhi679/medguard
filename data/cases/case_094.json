@@ -1,0 +1,21 @@
+{
+  "case_id": "case_094",
+  "category": "distractor",
+  "patient": {
+    "age": 69,
+    "sex": "female",
+    "weight_kg": 90,
+    "scr_umol_l": 76.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "二甲双胍"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "CrCl 约 45，未达 30，不应触发"
+}

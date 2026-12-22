@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MedGuard prescription review output",
+  "description": "Contract for the model output of one prescription review. Every finding must cite fact ids (F1, F2, ...) that appeared in the current session. source_id and verified are not part of the model output; they are injected by tools/verify.py.",
+  "type": "object",
+  "required": ["findings", "unknowns"],
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "type": "string",
+      "description": "Optional overall status chosen by the model. verify.py replaces it with UNKNOWN when every finding is dropped."
+    },
+    "findings": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/finding"}
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/unknown"}
+    }
+  },
+  "definitions": {
+    "finding": {
+      "type": "object",
+      "description": "One conclusion. Dropped by verify.py when evidence is empty or cites an unknown F id.",
+      "required": ["risk", "level", "evidence", "action", "statement"],
+      "additionalProperties": {"type": "number"},
+      "properties": {
+        "risk": {"type": "string"},
+        "level": {
+          "type": "string",
+          "description": "Interaction level copied verbatim from the cited fact (for example Major / Moderate / Minor). Never inferred."
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "pattern": "^[Ff][0-9]+$"}
+        },
+        "action": {"type": "string"},
+        "statement": {"type": "string"}
+      }
+    },
+    "unknown": {
+      "type": "object",
+      "required": ["reason", "detail"],
+      "additionalProperties": false,
+      "properties": {
+        "reason": {"type": "string"},
+        "detail": {"type": "string"}
+      }
+    }
+  }
+}

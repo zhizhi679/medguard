@@ -1,0 +1,11 @@
+{
+  "age": 78,
+  "sex": "female",
+  "weight_kg": 51,
+  "scr_umol_l": 39.8,
+  "diagnoses": [],
+  "drugs": [
+    "呋塞米"
+  ],
+  "durations": {}
+}

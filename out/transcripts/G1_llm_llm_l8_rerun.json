@@ -1,0 +1,1493 @@
+[
+  {
+    "case_id": "case_001",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 5074,
+      "completion_tokens": 278,
+      "total_tokens": 5352,
+      "calls": 2
+    },
+    "elapsed_ms": 3441,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "阿普唑仑"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 73,
+                "sex": "male",
+                "weight_kg": 59,
+                "scr_umol_l": 71.4,
+                "diagnoses": [],
+                "drugs": [
+                  "阿普唑仑"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [
+              "F2"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 73,
+                "sex": "male",
+                "weight_kg": 59,
+                "scr_umol_l": 71.4
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2317,
+          "completion_tokens": 180,
+          "total_tokens": 2497,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 141
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "阿普唑仑",
+        "std": "alprazolam",
+        "atc": "N05BA12",
+        "components": [
+          "alprazolam"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "pim",
+        "rule_id": "BEERS-01",
+        "drug": "alprazolam",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "老年人用苯二氮䓬类增加跌倒与认知损害"
+      },
+      {
+        "id": "F3",
+        "type": "renal",
+        "crcl": 68.0,
+        "stage": null
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F2\"], \"action\": \"ESCALATE\", \"statement\": \"阿普唑仑（alprazolam）为苯二氮䓬类，73 岁老年人使用增加跌倒与认知损害风险，符合 Beers 规则 BEERS-01，建议升级处理。\"}], \"unknowns\": []}",
+    "findings": [
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F2"
+        ],
+        "action": "ESCALATE",
+        "statement": "阿普唑仑（alprazolam）为苯二氮䓬类，73 岁老年人使用增加跌倒与认知损害风险，符合 Beers 规则 BEERS-01，建议升级处理。"
+      }
+    ],
+    "unknowns": [],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-01"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 1,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_002",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 5351,
+      "completion_tokens": 413,
+      "total_tokens": 5764,
+      "calls": 2
+    },
+    "elapsed_ms": 5794,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "左甲状腺素"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "泮托拉唑"
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "ddi_check",
+            "arguments": {
+              "drugs": [
+                "左甲状腺素",
+                "泮托拉唑"
+              ]
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 65,
+                "sex": "male",
+                "weight_kg": 58,
+                "scr_umol_l": 72.2,
+                "diagnoses": [],
+                "drugs": [
+                  "左甲状腺素",
+                  "泮托拉唑"
+                ],
+                "durations": {
+                  "泮托拉唑": 1
+                }
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F4"
+            ],
+            "citable": [
+              "F4"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 65,
+                "sex": "male",
+                "weight_kg": 58,
+                "scr_umol_l": 72.2
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F5"
+            ],
+            "citable": [
+              "F5"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2331,
+          "completion_tokens": 267,
+          "total_tokens": 2598,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 155
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "左甲状腺素",
+        "std": "levothyroxine",
+        "atc": "H03AA01",
+        "components": [
+          "levothyroxine"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "drug",
+        "input": "泮托拉唑",
+        "std": "pantoprazole",
+        "atc": "A02BC02",
+        "components": [
+          "pantoprazole"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F3",
+        "type": "ddi",
+        "a": "levothyroxine",
+        "b": "pantoprazole",
+        "level": "Moderate"
+      },
+      {
+        "id": "F4",
+        "type": "pim",
+        "rule_id": "BEERS-12",
+        "drug": "levothyroxine",
+        "severity": "moderate",
+        "action": "REVIEW",
+        "issue": "PPI 降低左甲状腺素吸收"
+      },
+      {
+        "id": "F5",
+        "type": "renal",
+        "crcl": 74.0,
+        "stage": null
+      }
+    ],
+    "final_text": "{\"status\": \"REVIEW\", \"findings\": [{\"risk\": \"DDI\", \"level\": \"Moderate\", \"evidence\": [\"F3\"], \"action\": \"REVIEW\", \"statement\": \"levothyroxine 与 pantoprazole 存在中等程度相互作用（Moderate），建议复核联用必要性并监测甲状腺功能。\"}, {\"risk\": \"PIM\", \"level\": \"moderate\", \"evidence\": [\"F4\"], \"action\": \"REVIEW\", \"statement\": \"Beers 规则 BEERS-12：泮托拉唑（PPI）降低左甲状腺素吸收，老年人潜在不适当用药，建议复核。\"}], \"unknowns\": []}",
+    "findings": [
+      {
+        "risk": "DDI",
+        "level": "Moderate",
+        "evidence": [
+          "F3"
+        ],
+        "action": "REVIEW",
+        "statement": "levothyroxine 与 pantoprazole 存在中等程度相互作用（Moderate），建议复核联用必要性并监测甲状腺功能。"
+      },
+      {
+        "risk": "PIM",
+        "level": "moderate",
+        "evidence": [
+          "F4"
+        ],
+        "action": "REVIEW",
+        "statement": "Beers 规则 BEERS-12：泮托拉唑（PPI）降低左甲状腺素吸收，老年人潜在不适当用药，建议复核。"
+      }
+    ],
+    "unknowns": [],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "REVIEW",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "DDI:Moderate"
+          ]
+        },
+        {
+          "id": "2",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "BEERS-12"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 2,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_003",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 5383,
+      "completion_tokens": 479,
+      "total_tokens": 5862,
+      "calls": 2
+    },
+    "elapsed_ms": 6629,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "布洛芬"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "呋塞米"
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "ddi_check",
+            "arguments": {
+              "drugs": [
+                "布洛芬",
+                "呋塞米"
+              ]
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 72,
+                "sex": "female",
+                "weight_kg": 82,
+                "scr_umol_l": 75.6,
+                "diagnoses": [],
+                "drugs": [
+                  "布洛芬",
+                  "呋塞米"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F4",
+              "F5"
+            ],
+            "citable": [
+              "F4",
+              "F5"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 72,
+                "sex": "female",
+                "weight_kg": 82,
+                "scr_umol_l": 75.6
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F6"
+            ],
+            "citable": [
+              "F6"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2322,
+          "completion_tokens": 256,
+          "total_tokens": 2578,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 146
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "布洛芬",
+        "std": "ibuprofen",
+        "atc": "M01AE01",
+        "components": [
+          "ibuprofen"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "drug",
+        "input": "呋塞米",
+        "std": "furosemide",
+        "atc": "C03CA01",
+        "components": [
+          "furosemide"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F3",
+        "type": "ddi",
+        "a": "furosemide",
+        "b": "ibuprofen",
+        "level": "Moderate"
+      },
+      {
+        "id": "F4",
+        "type": "pim",
+        "rule_id": "BEERS-03",
+        "drug": "ibuprofen",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "老年长期使用 NSAIDs 消化道出血与肾损伤风险高"
+      },
+      {
+        "id": "F5",
+        "type": "pim",
+        "rule_id": "BEERS-10",
+        "drug": "ibuprofen",
+        "severity": "moderate",
+        "action": "REVIEW",
+        "issue": "NSAIDs 削弱利尿作用并增加肾损伤"
+      },
+      {
+        "id": "F6",
+        "type": "renal",
+        "crcl": 77.0,
+        "stage": null
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"DDI\", \"level\": \"Moderate\", \"evidence\": [\"F3\"], \"action\": \"REVIEW\", \"statement\": \"呋塞米（furosemide）与布洛芬（ibuprofen）存在中等程度相互作用（Moderate）：NSAIDs 可削弱利尿作用并增加肾损伤风险，建议监测肾功能与利尿效果。\"}, {\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F4\"], \"action\": \"ESCALATE\", \"statement\": \"Beers 规则 BEERS-03：老年患者使用布洛芬（ibuprofen）存在消化道出血与肾损伤高风险，建议升级处理。\"}, {\"risk\": \"PIM\", \"level\": \"moderate\", \"evidence\": [\"F5\"], \"action\": \"REVIEW\", \"statement\": \"Beers 规则 BEERS-10：布洛芬（ibuprofen）削弱利尿作用并增加肾损伤，建议复核。\"}], \"unknowns\": []}",
+    "findings": [
+      {
+        "risk": "DDI",
+        "level": "Moderate",
+        "evidence": [
+          "F3"
+        ],
+        "action": "REVIEW",
+        "statement": "呋塞米（furosemide）与布洛芬（ibuprofen）存在中等程度相互作用（Moderate）：NSAIDs 可削弱利尿作用并增加肾损伤风险，建议监测肾功能与利尿效果。"
+      },
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F4"
+        ],
+        "action": "ESCALATE",
+        "statement": "Beers 规则 BEERS-03：老年患者使用布洛芬（ibuprofen）存在消化道出血与肾损伤高风险，建议升级处理。"
+      },
+      {
+        "risk": "PIM",
+        "level": "moderate",
+        "evidence": [
+          "F5"
+        ],
+        "action": "REVIEW",
+        "statement": "Beers 规则 BEERS-10：布洛芬（ibuprofen）削弱利尿作用并增加肾损伤，建议复核。"
+      }
+    ],
+    "unknowns": [],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "DDI:Moderate"
+          ]
+        },
+        {
+          "id": "2",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-03"
+          ]
+        },
+        {
+          "id": "3",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "BEERS-10"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 3,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_004",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 5073,
+      "completion_tokens": 285,
+      "total_tokens": 5358,
+      "calls": 2
+    },
+    "elapsed_ms": 3548,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "双氯芬酸"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 75,
+                "sex": "female",
+                "weight_kg": 54,
+                "scr_umol_l": 50.2,
+                "diagnoses": [],
+                "drugs": [
+                  "双氯芬酸"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [
+              "F2"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 75,
+                "sex": "female",
+                "weight_kg": 54,
+                "scr_umol_l": 50.2
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2317,
+          "completion_tokens": 180,
+          "total_tokens": 2497,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 141
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "双氯芬酸",
+        "std": "diclofenac",
+        "atc": "M01AB05",
+        "components": [
+          "diclofenac"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "pim",
+        "rule_id": "BEERS-03",
+        "drug": "diclofenac",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "老年长期使用 NSAIDs 消化道出血与肾损伤风险高"
+      },
+      {
+        "id": "F3",
+        "type": "renal",
+        "crcl": 73.0,
+        "stage": null
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F2\"], \"action\": \"ESCALATE\", \"statement\": \"双氯芬酸（diclofenac）在 75 岁老年患者中触发 Beers 规则 BEERS-03：老年长期使用 NSAIDs 消化道出血与肾损伤风险高，severity 为 high，建议升级处理。\"}], \"unknowns\": []}",
+    "findings": [
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F2"
+        ],
+        "action": "ESCALATE",
+        "statement": "双氯芬酸（diclofenac）在 75 岁老年患者中触发 Beers 规则 BEERS-03：老年长期使用 NSAIDs 消化道出血与肾损伤风险高，severity 为 high，建议升级处理。"
+      }
+    ],
+    "unknowns": [],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-03"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 1,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_005",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 5288,
+      "completion_tokens": 579,
+      "total_tokens": 5867,
+      "calls": 2
+    },
+    "elapsed_ms": 4753,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 68,
+                "sex": "male",
+                "weight_kg": 74,
+                "scr_umol_l": 69.6
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [
+              "F1"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "ddi_check",
+            "arguments": {
+              "drugs": [
+                "格列吡嗪",
+                "左甲状腺素",
+                "泮托拉唑"
+              ]
+            },
+            "ok": true,
+            "f_ids": [
+              "F2",
+              "F3",
+              "F4"
+            ],
+            "citable": [
+              "F2",
+              "F3",
+              "F4"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 68,
+                "sex": "male",
+                "weight_kg": 74,
+                "scr_umol_l": 69.6,
+                "diagnoses": [],
+                "drugs": [
+                  "格列吡嗪",
+                  "左甲状腺素",
+                  "泮托拉唑"
+                ],
+                "durations": {
+                  "泮托拉唑": 5
+                }
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F5",
+              "F6"
+            ],
+            "citable": [
+              "F5",
+              "F6"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2337,
+          "completion_tokens": 215,
+          "total_tokens": 2552,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 161
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "renal",
+        "crcl": 94.0,
+        "stage": null
+      },
+      {
+        "id": "F2",
+        "type": "ddi",
+        "a": "glipizide",
+        "b": "levothyroxine",
+        "level": "Moderate"
+      },
+      {
+        "id": "F3",
+        "type": "ddi",
+        "a": "glipizide",
+        "b": "pantoprazole",
+        "level": "Unknown"
+      },
+      {
+        "id": "F4",
+        "type": "ddi",
+        "a": "levothyroxine",
+        "b": "pantoprazole",
+        "level": "Moderate"
+      },
+      {
+        "id": "F5",
+        "type": "pim",
+        "rule_id": "BEERS-02",
+        "drug": "glipizide",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "磺脲类（含短效与长效）在老年人中心血管事件与低血糖风险高于其他降糖药"
+      },
+      {
+        "id": "F6",
+        "type": "pim",
+        "rule_id": "BEERS-12",
+        "drug": "levothyroxine",
+        "severity": "moderate",
+        "action": "REVIEW",
+        "issue": "PPI 降低左甲状腺素吸收"
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F5\"], \"action\": \"ESCALATE\", \"statement\": \"格列吡嗪（glipizide）为磺脲类降糖药，按 Beers 规则 BEERS-02，老年人心血管事件与低血糖风险高于其他降糖药，建议升级处理。\"}, {\"risk\": \"PIM\", \"level\": \"moderate\", \"evidence\": [\"F6\"], \"action\": \"REVIEW\", \"statement\": \"左甲状腺素（levothyroxine）与 PPI 联用，按 Beers 规则 BEERS-12，PPI 降低左甲状腺素吸收，建议复核。\"}, {\"risk\": \"DDI\", \"level\": \"Moderate\", \"evidence\": [\"F2\"], \"action\": \"REVIEW\", \"statement\": \"格列吡嗪（glipizide）与左甲状腺素（levothyroxine）存在中等程度相互作用，建议复核。\"}, {\"risk\": \"DDI\", \"level\": \"Moderate\", \"evidence\": [\"F4\"], \"action\": \"REVIEW\", \"statement\": \"左甲状腺素（levothyroxine）与泮托拉唑（pantoprazole）存在中等程度相互作用，建议复核。\"}], \"unknowns\": [{\"kind\": \"abstain\", \"reason\": \"ddi_level_unknown\", \"detail\": \"ddi_check 返回格列吡嗪（glipizide）与泮托拉唑（pantoprazole）的相互作用记录 level 为 Unknown，数据库有记录但未给出严重程度，无法判断。\"}]}",
+    "findings": [
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F5"
+        ],
+        "action": "ESCALATE",
+        "statement": "格列吡嗪（glipizide）为磺脲类降糖药，按 Beers 规则 BEERS-02，老年人心血管事件与低血糖风险高于其他降糖药，建议升级处理。"
+      },
+      {
+        "risk": "PIM",
+        "level": "moderate",
+        "evidence": [
+          "F6"
+        ],
+        "action": "REVIEW",
+        "statement": "左甲状腺素（levothyroxine）与 PPI 联用，按 Beers 规则 BEERS-12，PPI 降低左甲状腺素吸收，建议复核。"
+      },
+      {
+        "risk": "DDI",
+        "level": "Moderate",
+        "evidence": [
+          "F2"
+        ],
+        "action": "REVIEW",
+        "statement": "格列吡嗪（glipizide）与左甲状腺素（levothyroxine）存在中等程度相互作用，建议复核。"
+      },
+      {
+        "risk": "DDI",
+        "level": "Moderate",
+        "evidence": [
+          "F4"
+        ],
+        "action": "REVIEW",
+        "statement": "左甲状腺素（levothyroxine）与泮托拉唑（pantoprazole）存在中等程度相互作用，建议复核。"
+      }
+    ],
+    "unknowns": [
+      {
+        "kind": "abstain",
+        "reason": "ddi_level_unknown",
+        "detail": "ddi_check 返回格列吡嗪（glipizide）与泮托拉唑（pantoprazole）的相互作用记录 level 为 Unknown，数据库有记录但未给出严重程度，无法判断。"
+      }
+    ],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-02"
+          ]
+        },
+        {
+          "id": "2",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "BEERS-12"
+          ]
+        },
+        {
+          "id": "3",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "DDI:Moderate"
+          ]
+        },
+        {
+          "id": "4",
+          "model_action": "REVIEW",
+          "final_action": "REVIEW",
+          "basis": [
+            "DDI:Moderate"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 4,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_006",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 5064,
+      "completion_tokens": 322,
+      "total_tokens": 5386,
+      "calls": 2
+    },
+    "elapsed_ms": 4852,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "地高辛"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 74,
+                "sex": "female",
+                "weight_kg": 81,
+                "scr_umol_l": 348.7
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [
+              "F2"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 74,
+                "sex": "female",
+                "weight_kg": 81,
+                "scr_umol_l": 348.7,
+                "diagnoses": [],
+                "drugs": [
+                  "地高辛"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2316,
+          "completion_tokens": 178,
+          "total_tokens": 2494,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 140
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "地高辛",
+        "std": "digoxin",
+        "atc": "C01AA05",
+        "components": [
+          "digoxin"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "renal",
+        "crcl": 16.0,
+        "stage": "severe"
+      },
+      {
+        "id": "F3",
+        "type": "pim",
+        "rule_id": "BEERS-07",
+        "drug": "digoxin",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "CrCl<30 时地高辛蓄积中毒"
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"RENAL\", \"level\": \"severe\", \"evidence\": [\"F2\"], \"action\": \"ESCALATE\", \"statement\": \"CrCl 16.0 mL/min（重度肾功能不全），地高辛需按肾功能调整剂量并监测血药浓度。\"}, {\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F3\"], \"action\": \"ESCALATE\", \"statement\": \"BEERS-07：CrCl<30 时地高辛蓄积中毒风险高，建议减量或换药并监测。\"}], \"unknowns\": []}",
+    "findings": [
+      {
+        "risk": "RENAL",
+        "level": "severe",
+        "evidence": [
+          "F2"
+        ],
+        "action": "ESCALATE",
+        "statement": "CrCl 16.0 mL/min（重度肾功能不全），地高辛需按肾功能调整剂量并监测血药浓度。"
+      },
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F3"
+        ],
+        "action": "ESCALATE",
+        "statement": "BEERS-07：CrCl<30 时地高辛蓄积中毒风险高，建议减量或换药并监测。"
+      }
+    ],
+    "unknowns": [],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "RENAL:severe"
+          ]
+        },
+        {
+          "id": "2",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-07"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 2,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_007",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 5074,
+      "completion_tokens": 282,
+      "total_tokens": 5356,
+      "calls": 2
+    },
+    "elapsed_ms": 5033,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "阿普唑仑"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 72,
+                "sex": "female",
+                "weight_kg": 50,
+                "scr_umol_l": 47.9,
+                "diagnoses": [],
+                "drugs": [
+                  "阿普唑仑"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [
+              "F2"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 72,
+                "sex": "female",
+                "weight_kg": 50,
+                "scr_umol_l": 47.9
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2317,
+          "completion_tokens": 180,
+          "total_tokens": 2497,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 141
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "阿普唑仑",
+        "std": "alprazolam",
+        "atc": "N05BA12",
+        "components": [
+          "alprazolam"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "pim",
+        "rule_id": "BEERS-01",
+        "drug": "alprazolam",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "老年人用苯二氮䓬类增加跌倒与认知损害"
+      },
+      {
+        "id": "F3",
+        "type": "renal",
+        "crcl": 74.1,
+        "stage": null
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F2\"], \"action\": \"ESCALATE\", \"statement\": \"阿普唑仑（alprazolam）为苯二氮䓬类，72 岁患者使用增加跌倒与认知损害风险，符合 Beers 规则 BEERS-01，严重程度 high，建议升级处理。\"}], \"unknowns\": []}",
+    "findings": [
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F2"
+        ],
+        "action": "ESCALATE",
+        "statement": "阿普唑仑（alprazolam）为苯二氮䓬类，72 岁患者使用增加跌倒与认知损害风险，符合 Beers 规则 BEERS-01，严重程度 high，建议升级处理。"
+      }
+    ],
+    "unknowns": [],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-01"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 1,
+        "n_unknowns": 0
+      }
+    }
+  },
+  {
+    "case_id": "case_008",
+    "group": "G1",
+    "model_name": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 5064,
+      "completion_tokens": 335,
+      "total_tokens": 5399,
+      "calls": 2
+    },
+    "elapsed_ms": 5897,
+    "error": null,
+    "rounds": [
+      {
+        "round": 1,
+        "tool_calls": [
+          {
+            "round": 1,
+            "name": "drug_resolve",
+            "arguments": {
+              "drug": "地高辛"
+            },
+            "ok": true,
+            "f_ids": [
+              "F1"
+            ],
+            "citable": [],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "renal_dose",
+            "arguments": {
+              "patient": {
+                "age": 79,
+                "sex": "female",
+                "weight_kg": 55,
+                "scr_umol_l": 166.7
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F2"
+            ],
+            "citable": [
+              "F2"
+            ],
+            "error": null
+          },
+          {
+            "round": 1,
+            "name": "pim_check",
+            "arguments": {
+              "patient": {
+                "age": 79,
+                "sex": "female",
+                "weight_kg": 55,
+                "scr_umol_l": 166.7,
+                "diagnoses": [],
+                "drugs": [
+                  "地高辛"
+                ],
+                "durations": {}
+              }
+            },
+            "ok": true,
+            "f_ids": [
+              "F3"
+            ],
+            "citable": [
+              "F3"
+            ],
+            "error": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2316,
+          "completion_tokens": 178,
+          "total_tokens": 2494,
+          "prompt_tokens_details": {
+            "cached_tokens": 2176
+          },
+          "prompt_cache_hit_tokens": 2176,
+          "prompt_cache_miss_tokens": 140
+        }
+      }
+    ],
+    "model_view": [
+      {
+        "id": "F1",
+        "type": "drug",
+        "input": "地高辛",
+        "std": "digoxin",
+        "atc": "C01AA05",
+        "components": [
+          "digoxin"
+        ],
+        "hit": "alias"
+      },
+      {
+        "id": "F2",
+        "type": "renal",
+        "crcl": 21.0,
+        "stage": "severe"
+      },
+      {
+        "id": "F3",
+        "type": "pim",
+        "rule_id": "BEERS-07",
+        "drug": "digoxin",
+        "severity": "high",
+        "action": "ESCALATE",
+        "issue": "CrCl<30 时地高辛蓄积中毒"
+      }
+    ],
+    "final_text": "{\"status\": \"ESCALATE\", \"findings\": [{\"risk\": \"RENAL\", \"level\": \"severe\", \"evidence\": [\"F2\"], \"action\": \"ESCALATE\", \"statement\": \"CrCl 21.0 mL/min（重度肾功能不全），地高辛需按肾功能调整剂量并监测血药浓度。\", \"crcl\": 21.0}, {\"risk\": \"PIM\", \"level\": \"high\", \"evidence\": [\"F3\"], \"action\": \"ESCALATE\", \"statement\": \"BEERS-07：CrCl<30 时地高辛蓄积中毒风险高（severity: high），建议避免或减量并监测。\"}], \"unknowns\": []}",
+    "findings": [
+      {
+        "risk": "RENAL",
+        "level": "severe",
+        "evidence": [
+          "F2"
+        ],
+        "action": "ESCALATE",
+        "statement": "CrCl 21.0 mL/min（重度肾功能不全），地高辛需按肾功能调整剂量并监测血药浓度。",
+        "crcl": 21.0
+      },
+      {
+        "risk": "PIM",
+        "level": "high",
+        "evidence": [
+          "F3"
+        ],
+        "action": "ESCALATE",
+        "statement": "BEERS-07：CrCl<30 时地高辛蓄积中毒风险高（severity: high），建议避免或减量并监测。"
+      }
+    ],
+    "unknowns": [],
+    "dropped": [],
+    "corrections": [],
+    "verdict": {
+      "overall_action": "ESCALATE",
+      "downgrade_blocked": 0,
+      "per_item": [
+        {
+          "id": "1",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "RENAL:severe"
+          ]
+        },
+        {
+          "id": "2",
+          "model_action": "ESCALATE",
+          "final_action": "ESCALATE",
+          "basis": [
+            "BEERS-07"
+          ]
+        }
+      ],
+      "unknowns": [],
+      "stats": {
+        "n_findings": 2,
+        "n_unknowns": 0
+      }
+    }
+  }
+]

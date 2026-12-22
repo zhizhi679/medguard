@@ -1,0 +1,32 @@
+{
+  "case_id": "case_035",
+  "category": "positive",
+  "patient": {
+    "age": 69,
+    "sex": "female",
+    "weight_kg": 53,
+    "scr_umol_l": 63.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "布洛芬",
+    "呋塞米"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-03",
+      "BEERS-10"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "furosemide",
+        "b": "ibuprofen",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter790/DDInter900"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-03 年龄规则；命中 BEERS-10 联用规则；含 Moderate 相互作用 furosemide + ibuprofen"
+}

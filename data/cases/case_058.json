@@ -1,0 +1,29 @@
+{
+  "case_id": "case_058",
+  "category": "positive",
+  "patient": {
+    "age": 79,
+    "sex": "female",
+    "weight_kg": 73,
+    "scr_umol_l": 46.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "ulipristal",
+    "venetoclax"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "ulipristal",
+        "b": "venetoclax",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1897/DDInter1926"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 ulipristal + venetoclax"
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "case_080",
+  "category": "positive",
+  "patient": {
+    "age": 67,
+    "sex": "female",
+    "weight_kg": 46,
+    "scr_umol_l": 32.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "hydrocodone",
+    "linezolid"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "hydrocodone",
+        "b": "linezolid",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1073/DDInter884"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 hydrocodone + linezolid"
+}

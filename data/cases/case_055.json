@@ -1,0 +1,29 @@
+{
+  "case_id": "case_055",
+  "category": "positive",
+  "patient": {
+    "age": 65,
+    "sex": "male",
+    "weight_kg": 72,
+    "scr_umol_l": 89.6,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "etodolac",
+    "ioversol"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "etodolac",
+        "b": "ioversol",
+        "level": "Major",
+        "source_id": "DDInter:DDInter699/DDInter966"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 etodolac + ioversol"
+}

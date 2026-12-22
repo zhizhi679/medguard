@@ -1,0 +1,12 @@
+{
+  "age": 79,
+  "sex": "male",
+  "weight_kg": 52,
+  "scr_umol_l": 324.5,
+  "diagnoses": [],
+  "drugs": [
+    "布洛芬",
+    "二甲双胍"
+  ],
+  "durations": {}
+}

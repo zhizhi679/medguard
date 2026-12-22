@@ -1,0 +1,23 @@
+{
+  "case_id": "case_024",
+  "category": "positive",
+  "patient": {
+    "age": 65,
+    "sex": "male",
+    "weight_kg": 60,
+    "scr_umol_l": 78.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "阿普唑仑"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-01"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "命中 BEERS-01 年龄规则"
+}

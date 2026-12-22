@@ -1,0 +1,32 @@
+{
+  "case_id": "case_023",
+  "category": "positive",
+  "patient": {
+    "age": 73,
+    "sex": "male",
+    "weight_kg": 49,
+    "scr_umol_l": 167.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "布洛芬",
+    "地高辛"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-03",
+      "BEERS-07"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "digoxin",
+        "b": "ibuprofen",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter554/DDInter900"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-03 年龄规则；命中 BEERS-07 肾功能规则；含 Moderate 相互作用 digoxin + ibuprofen"
+}

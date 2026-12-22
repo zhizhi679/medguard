@@ -1,0 +1,12 @@
+{
+  "age": 69,
+  "sex": "male",
+  "weight_kg": 70,
+  "scr_umol_l": 62.9,
+  "diagnoses": [],
+  "drugs": [
+    "epoprostenol",
+    "ponatinib"
+  ],
+  "durations": {}
+}

@@ -1,0 +1,68 @@
+# 规则集证伪记录：BEERS-08（ACEI + CrCl<30）因与 KDIGO 2022 建议方向相反被剔除。
+# KDIGO 2022/2024 建议 eGFR<30 时继续使用 ACEI/ARB 并监测，而非避免；对正确用药报警属安全方向错误，且无 Beers 出处。
+# 现存 11 条：A 类 7 条（01/02/03/04/06/09/11），B 类 4 条（05/07/10/12）。
+rules:
+  - {id: BEERS-01, type: drug_age, drugs: [diazepam, estazolam, alprazolam], age_min: 65,
+     severity: high, action: ESCALATE, issue: "老年人用苯二氮䓬类增加跌倒与认知损害",
+     source: "AGS Beers Criteria 2023", source_tier: A, source_prefix: Beers2023,
+     source_ref: "Table 2（CNS）Benzodiazepines：Avoid（条目内含 Alprazolam / Diazepam / Estazolam）",
+     age_basis: "Table 2（CNS）Benzodiazepines：Avoid；适用人群 ≥65（原文引言）"}
+  - {id: BEERS-02, type: drug_age, drugs: [glimepiride, glipizide], age_min: 65,
+     severity: high, action: ESCALATE, issue: "磺脲类（含短效与长效）在老年人中心血管事件与低血糖风险高于其他降糖药",
+     source: "AGS Beers Criteria 2023", source_tier: A, source_prefix: Beers2023,
+     source_ref: "Table 2（Endocrine）Sulfonylureas (all, including short- and long-acting)：Avoid",
+     age_basis: "Table 2（Endocrine）Sulfonylureas（all, including short- and long-acting）：Avoid；适用人群 ≥65",
+     remark: "2023 版把 2019 版的“仅长效磺脲类”扩展为全部磺脲类（见 Table 10 Modified）；原 age_min 75 在 2023 版中无依据，已改为 65"}
+  - {id: BEERS-03, type: drug_age, drugs: [ibuprofen, diclofenac], age_min: 65,
+     severity: high, action: ESCALATE, issue: "老年长期使用 NSAIDs 消化道出血与肾损伤风险高",
+     source: "AGS Beers Criteria 2023", source_tier: A, source_prefix: Beers2023,
+     source_ref: "Table 2（Pain medications）Non-COX-2 selective NSAIDs, oral：Avoid chronic use unless other alternatives are not effective and patient can take a gastroprotective agent",
+     age_basis: "Table 2（Pain medications）Non-COX-2 selective NSAIDs, oral：Avoid chronic use；适用人群 ≥65",
+     remark: "已知过度触发来源：原文限定 chronic use（长期使用），本规则按设计不加时长条件，任何 ≥65 岁的 NSAIDs 用药都会命中；原文条目未列 celecoxib（COX-2 selective），已从本规则移除"}
+  - {id: BEERS-04, type: drug_duration, drugs: [omeprazole, pantoprazole], age_min: 65, weeks_above: 8,
+     except_if_drugs: [ibuprofen, diclofenac, celecoxib, prednisone],
+     severity: moderate, action: REVIEW, issue: "PPI 超过 8 周增加艰难梭菌与骨折风险",
+     source: "AGS Beers Criteria 2023", source_tier: A, source_prefix: Beers2023,
+     source_ref: "Table 2（Gastrointestinal）Proton-pump inhibitors：Avoid scheduled use for >8 weeks unless for high-risk patients (e.g., oral extended-release medications, chronic NSAID use)",
+     age_basis: "Table 2（Gastrointestinal）Proton-pump inhibitors：Avoid scheduled use for >8 weeks；适用人群 ≥65",
+     remark: "except_if_drugs 含泼尼松的依据是 2019 版 Table 2 同一条目（unless for high-risk patients (eg, oral corticosteroids or chronic NSAID use)）；2023 版该括注改为 oral extended-release medications / chronic NSAID use，未再点名糖皮质激素。例外只在例外药有明确长期时长记录时才成立：未记时长不豁免，该药写入 missing_fields"}
+  - {id: BEERS-05, type: drug_crcl, drugs: [metformin], age_min: 65, crcl_below: 30,
+     severity: high, action: ESCALATE, issue: "CrCl<30 时二甲双胍乳酸酸中毒风险",
+     source: "STOPP/START criteria v3 (2023)", source_tier: B, source_prefix: STOPPv3,
+     source_ref: "STOPP v3 Section E（Renal System）第 6 条：Metformin if eGFR < 30 ml/min/1.73m2 (risk of lactic acidosis)",
+     age_basis: "默认 65（Beers 2023 适用人群）",
+     remark: "Beers 2023 Table 6 无二甲双胍条目；替代出处按 STOPP v3 Appendix 1 原文核对；原文用 eGFR，本规则用 CrCl"}
+  - {id: BEERS-06, type: drug_crcl, drugs: [spironolactone], age_min: 65, crcl_below: 30,
+     severity: high, action: ESCALATE, issue: "CrCl<30 时螺内酯高钾风险",
+     source: "AGS Beers Criteria 2023", source_tier: A, source_prefix: Beers2023,
+     source_ref: "Table 6 Spironolactone：CrCl <30 → Avoid（Hyperkalemia）",
+     age_basis: "Table 6 Spironolactone：CrCl<30 Avoid；适用人群 ≥65"}
+  - {id: BEERS-07, type: drug_crcl, drugs: [digoxin], age_min: 65, crcl_below: 30,
+     severity: high, action: ESCALATE, issue: "CrCl<30 时地高辛蓄积中毒",
+     source: "STOPP/START criteria v3 (2023)", source_tier: B, source_prefix: STOPPv3,
+     source_ref: "STOPP v3 Section E（Renal System）第 1 条：Digoxin at a long-term (i.e. more than 90 days) maintenance dose ≥125µg/day if eGFR < 30 ml/min/1.73m2",
+     age_basis: "默认 65（Beers 2023 适用人群）",
+     remark: "已知过度触发来源：原文另有“≥125µg/日且用药 >90 天”两个条件，本规则未建模，故比原文宽；原文用 eGFR，本规则用 CrCl"}
+  - {id: BEERS-09, type: drug_drug, drugs: [ibuprofen, diclofenac, celecoxib], with_drugs: [prednisone], age_min: 65,
+     severity: high, action: ESCALATE, issue: "NSAIDs 联用糖皮质激素消化道出血风险显著升高",
+     source: "AGS Beers Criteria 2023", source_tier: A, source_prefix: Beers2023,
+     source_ref: "Table 2（Pain medications）Non-COX-2 selective NSAIDs, oral：Avoid short-term regular scheduled use in combination with oral or parenteral corticosteroids（2023 Table 10 注明由 2019 Table 5 “Corticosteroids, oral or parenteral + NSAIDs” 并入）",
+     age_basis: "默认 65（Beers 2023 适用人群）",
+     remark: "celecoxib 保留在本联用规则属本项目决定：2023 Table 2 该条目只列 non-COX-2 selective NSAIDs，未列 celecoxib"}
+  - {id: BEERS-10, type: drug_drug, drugs: [ibuprofen, diclofenac, celecoxib], with_drugs: [furosemide], age_min: 65,
+     severity: moderate, action: REVIEW, issue: "NSAIDs 削弱利尿作用并增加肾损伤",
+     source: "STOPP/START criteria v3 (2023)", source_tier: B, source_prefix: STOPPv3,
+     source_ref: "STOPP v3 Section B（Cardiovascular System）第 19 条：NSAIDs or systemic corticosteroids with heart failure requiring loop diuretic therapy (risk of exacerbation of heart failure)",
+     age_basis: "默认 65（Beers 2023 适用人群）",
+     remark: "已知过度触发来源：原文限于“患心衰且需袢利尿剂治疗”，本规则无心衰条件；Beers 2019 与 2023 的 Table 5 均无 NSAID + 袢利尿剂条目"}
+  - {id: BEERS-11, type: drug_drug, drugs: [enalapril, perindopril], with_drugs: [spironolactone], age_min: 65,
+     severity: moderate, action: REVIEW, issue: "ACEI 联用保钾利尿剂高钾风险",
+     source: "AGS Beers Criteria 2023", source_tier: A, source_prefix: Beers2023,
+     source_ref: "Table 5 RAS inhibitors（ACEIs、ARBs、ARNIs、aliskiren）+ potassium-sparing diuretic：Avoid routine use in those with chronic kidney disease stage 3a or higher",
+     age_basis: "Table 5 RAS inhibitor + a potassium-sparing diuretic：Avoid；适用人群 ≥65",
+     remark: "原文括注只列 amiloride / triamterene，未点名螺内酯；螺内酯按药理属保钾利尿剂，纳入本规则属本项目判断"}
+  - {id: BEERS-12, type: drug_drug, drugs: [levothyroxine], with_drugs: [omeprazole, pantoprazole], age_min: 65,
+     severity: moderate, action: REVIEW, issue: "PPI 降低左甲状腺素吸收",
+     source: "本项目自定（机制推断，无指南背书）", source_tier: B, source_prefix: SELF, source_ref: none,
+     age_basis: "默认 65（Beers 2023 适用人群）",
+     remark: "Beers 2019 / 2023 与 STOPP v3 均无左甲状腺素 + PPI 条目（STOPP v3 只在 Section J 第 9 条涉及左甲状腺素用于亚临床甲减）"}

@@ -1,0 +1,12 @@
+{
+  "age": 78,
+  "sex": "female",
+  "weight_kg": 55,
+  "scr_umol_l": 33.3,
+  "diagnoses": [],
+  "drugs": [
+    "mifepristone",
+    "tamoxifen"
+  ],
+  "durations": {}
+}

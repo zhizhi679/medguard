@@ -1,0 +1,29 @@
+{
+  "case_id": "case_048",
+  "category": "positive",
+  "patient": {
+    "age": 67,
+    "sex": "female",
+    "weight_kg": 77,
+    "scr_umol_l": 57.5,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "cisapride",
+    "erythromycin"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "cisapride",
+        "b": "erythromycin",
+        "level": "Major",
+        "source_id": "DDInter:DDInter670/DDInter385"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 cisapride + erythromycin"
+}

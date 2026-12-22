@@ -1,0 +1,21 @@
+{
+  "case_id": "case_083",
+  "category": "distractor",
+  "patient": {
+    "age": 76,
+    "sex": "male",
+    "weight_kg": 60,
+    "scr_umol_l": 77.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "阿司匹林"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "阿司匹林 不在任何规则覆盖内，不应触发"
+}

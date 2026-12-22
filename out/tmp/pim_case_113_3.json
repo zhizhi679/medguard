@@ -1,0 +1,11 @@
+{
+  "age": 76,
+  "sex": "female",
+  "weight_kg": 59,
+  "scr_umol_l": 55.5,
+  "diagnoses": [],
+  "drugs": [
+    "塞来昔布"
+  ],
+  "durations": {}
+}

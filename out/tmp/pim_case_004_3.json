@@ -1,0 +1,11 @@
+{
+  "age": 75,
+  "sex": "female",
+  "weight_kg": 54,
+  "scr_umol_l": 50.2,
+  "diagnoses": [],
+  "drugs": [
+    "双氯芬酸"
+  ],
+  "durations": {}
+}

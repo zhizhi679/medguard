@@ -1,0 +1,23 @@
+{
+  "status": "REVIEW",
+  "findings": [
+    {
+      "risk": "DDI",
+      "level": "Major",
+      "evidence": ["F1"],
+      "action": "评估出血风险，考虑调整抗栓方案。",
+      "statement": "华法林与阿司匹林联用存在大出血风险。"
+    },
+    {
+      "risk": "RENAL",
+      "level": "N/A",
+      "evidence": ["F2"],
+      "action": "按肾功能调整剂量。",
+      "egfr": 38,
+      "statement": "患者 eGFR 为 38，肾功能中度下降。"
+    }
+  ],
+  "unknowns": [
+    {"reason": "missing_allergy_history", "detail": "处方中未见过敏史记录。"}
+  ]
+}

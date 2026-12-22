@@ -1,0 +1,29 @@
+{
+  "case_id": "case_079",
+  "category": "positive",
+  "patient": {
+    "age": 77,
+    "sex": "female",
+    "weight_kg": 71,
+    "scr_umol_l": 61.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "efalizumab",
+    "leflunomide"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "efalizumab",
+        "b": "leflunomide",
+        "level": "Major",
+        "source_id": "DDInter:DDInter623/DDInter1033"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 efalizumab + leflunomide"
+}

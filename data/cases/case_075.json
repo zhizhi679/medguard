@@ -1,0 +1,29 @@
+{
+  "case_id": "case_075",
+  "category": "positive",
+  "patient": {
+    "age": 65,
+    "sex": "male",
+    "weight_kg": 86,
+    "scr_umol_l": 91.0,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "eliglustat",
+    "ranolazine"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "eliglustat",
+        "b": "ranolazine",
+        "level": "Major",
+        "source_id": "DDInter:DDInter1570/DDInter629"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 eliglustat + ranolazine"
+}

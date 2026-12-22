@@ -1,0 +1,29 @@
+{
+  "case_id": "case_046",
+  "category": "positive",
+  "patient": {
+    "age": 75,
+    "sex": "female",
+    "weight_kg": 73,
+    "scr_umol_l": 56.3,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "bosutinib",
+    "infliximab"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "bosutinib",
+        "b": "infliximab",
+        "level": "Major",
+        "source_id": "DDInter:DDInter923/DDInter224"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 bosutinib + infliximab"
+}

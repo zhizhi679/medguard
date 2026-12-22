@@ -1,0 +1,12 @@
+{
+  "age": 74,
+  "sex": "female",
+  "weight_kg": 80,
+  "scr_umol_l": 91.8,
+  "diagnoses": [],
+  "drugs": [
+    "eravacycline",
+    "isotretinoin"
+  ],
+  "durations": {}
+}

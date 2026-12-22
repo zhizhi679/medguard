@@ -1,0 +1,23 @@
+{
+  "case_id": "case_026",
+  "category": "positive",
+  "patient": {
+    "age": 66,
+    "sex": "female",
+    "weight_kg": 77,
+    "scr_umol_l": 228.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "螺内酯"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-06"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "命中 BEERS-06 肾功能规则"
+}

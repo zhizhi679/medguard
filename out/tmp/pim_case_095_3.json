@@ -1,0 +1,11 @@
+{
+  "age": 78,
+  "sex": "male",
+  "weight_kg": 78,
+  "scr_umol_l": 60.0,
+  "diagnoses": [],
+  "drugs": [
+    "阿托伐他汀"
+  ],
+  "durations": {}
+}

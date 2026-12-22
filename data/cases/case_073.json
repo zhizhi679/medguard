@@ -1,0 +1,29 @@
+{
+  "case_id": "case_073",
+  "category": "positive",
+  "patient": {
+    "age": 75,
+    "sex": "female",
+    "weight_kg": 55,
+    "scr_umol_l": 41.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "astemizole",
+    "selpercatinib"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "astemizole",
+        "b": "selpercatinib",
+        "level": "Major",
+        "source_id": "DDInter:DDInter128/DDInter1658"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 astemizole + selpercatinib"
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "case_039",
+  "category": "positive",
+  "patient": {
+    "age": 72,
+    "sex": "male",
+    "weight_kg": 46,
+    "scr_umol_l": 37.7,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "双氯芬酸",
+    "泼尼松"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-03",
+      "BEERS-09"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "diclofenac",
+        "b": "prednisone",
+        "level": "Moderate",
+        "source_id": "DDInter:DDInter537/DDInter1515"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-03 年龄规则；命中 BEERS-09 联用规则；含 Moderate 相互作用 diclofenac + prednisone"
+}

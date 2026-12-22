@@ -1,0 +1,12 @@
+{
+  "age": 75,
+  "sex": "female",
+  "weight_kg": 71,
+  "scr_umol_l": 76.4,
+  "diagnoses": [],
+  "drugs": [
+    "abatacept",
+    "golimumab"
+  ],
+  "durations": {}
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "case_123",
+  "category": "boundary",
+  "patient": {
+    "age": 64,
+    "sex": "male",
+    "weight_kg": 80,
+    "scr_umol_l": 68.2,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "艾司唑仑"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：age=64（不触发 BEERS-01）"
+}

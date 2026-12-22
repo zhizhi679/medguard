@@ -1,0 +1,29 @@
+{
+  "case_id": "case_044",
+  "category": "positive",
+  "patient": {
+    "age": 74,
+    "sex": "female",
+    "weight_kg": 80,
+    "scr_umol_l": 91.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "eravacycline",
+    "isotretinoin"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "eravacycline",
+        "b": "isotretinoin",
+        "level": "Major",
+        "source_id": "DDInter:DDInter991/DDInter660"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 eravacycline + isotretinoin"
+}

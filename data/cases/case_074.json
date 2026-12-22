@@ -1,0 +1,29 @@
+{
+  "case_id": "case_074",
+  "category": "positive",
+  "patient": {
+    "age": 69,
+    "sex": "male",
+    "weight_kg": 70,
+    "scr_umol_l": 62.9,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "epoprostenol",
+    "ponatinib"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "epoprostenol",
+        "b": "ponatinib",
+        "level": "Major",
+        "source_id": "DDInter:DDInter657/DDInter1492"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 epoprostenol + ponatinib"
+}

@@ -1,0 +1,34 @@
+{
+  "case_id": "case_019",
+  "category": "positive",
+  "patient": {
+    "age": 67,
+    "sex": "male",
+    "weight_kg": 82,
+    "scr_umol_l": 99.3,
+    "diagnoses": [],
+    "durations": {
+      "泮托拉唑": 9
+    }
+  },
+  "drugs": [
+    "格列美脲",
+    "泮托拉唑"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-02",
+      "BEERS-04"
+    ],
+    "ddi_pairs": [
+      {
+        "a": "glimepiride",
+        "b": "pantoprazole",
+        "level": "Unknown",
+        "source_id": "DDInter:DDInter1388/DDInter825"
+      }
+    ],
+    "missing": []
+  },
+  "note": "命中 BEERS-02 年龄规则；命中 BEERS-04 用药时长规则；含 Unknown 相互作用 glimepiride + pantoprazole"
+}

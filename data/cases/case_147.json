@@ -1,0 +1,23 @@
+{
+  "case_id": "case_147",
+  "category": "boundary",
+  "patient": {
+    "age": 72,
+    "sex": "female",
+    "weight_kg": 47,
+    "scr_umol_l": 115.0,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "二甲双胍"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-05"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：CrCl=29.0（触发 BEERS-05）"
+}

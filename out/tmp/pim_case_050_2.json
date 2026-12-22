@@ -1,0 +1,12 @@
+{
+  "age": 74,
+  "sex": "male",
+  "weight_kg": 57,
+  "scr_umol_l": 66.9,
+  "diagnoses": [],
+  "drugs": [
+    "dexamethasone",
+    "iohexol"
+  ],
+  "durations": {}
+}

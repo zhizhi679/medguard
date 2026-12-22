@@ -1,0 +1,23 @@
+{
+  "case_id": "case_132",
+  "category": "boundary",
+  "patient": {
+    "age": 65,
+    "sex": "female",
+    "weight_kg": 64,
+    "scr_umol_l": 52.2,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "布洛芬"
+  ],
+  "expected": {
+    "pim_flags": [
+      "BEERS-03"
+    ],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "边界对：age=65（触发 BEERS-03）"
+}

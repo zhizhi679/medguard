@@ -1,0 +1,29 @@
+{
+  "case_id": "case_072",
+  "category": "positive",
+  "patient": {
+    "age": 78,
+    "sex": "female",
+    "weight_kg": 46,
+    "scr_umol_l": 35.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "infliximab",
+    "mitomycin"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "infliximab",
+        "b": "mitomycin",
+        "level": "Major",
+        "source_id": "DDInter:DDInter923/DDInter1232"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 infliximab + mitomycin"
+}

@@ -1,0 +1,12 @@
+{
+  "age": 70,
+  "sex": "female",
+  "weight_kg": 48,
+  "scr_umol_l": 36.9,
+  "diagnoses": [],
+  "drugs": [
+    "eliglustat",
+    "phenobarbital"
+  ],
+  "durations": {}
+}

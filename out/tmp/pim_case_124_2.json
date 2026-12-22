@@ -1,0 +1,11 @@
+{
+  "age": 65,
+  "sex": "male",
+  "weight_kg": 80,
+  "scr_umol_l": 68.2,
+  "diagnoses": [],
+  "drugs": [
+    "艾司唑仑"
+  ],
+  "durations": {}
+}

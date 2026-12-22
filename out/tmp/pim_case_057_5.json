@@ -1,0 +1,12 @@
+{
+  "age": 72,
+  "sex": "male",
+  "weight_kg": 74,
+  "scr_umol_l": 90.9,
+  "diagnoses": [],
+  "drugs": [
+    "iodixanol",
+    "sirolimus"
+  ],
+  "durations": {}
+}

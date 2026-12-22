@@ -1,0 +1,21 @@
+{
+  "case_id": "case_105",
+  "category": "distractor",
+  "patient": {
+    "age": 74,
+    "sex": "male",
+    "weight_kg": 50,
+    "scr_umol_l": 54.8,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "螺内酯"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "螺内酯 属联用规则药物，但未与联用搭档同用，不应触发"
+}

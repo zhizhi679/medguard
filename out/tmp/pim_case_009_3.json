@@ -1,0 +1,14 @@
+{
+  "age": 72,
+  "sex": "male",
+  "weight_kg": 74,
+  "scr_umol_l": 280.8,
+  "diagnoses": [],
+  "drugs": [
+    "奥美拉唑",
+    "二甲双胍"
+  ],
+  "durations": {
+    "奥美拉唑": 28
+  }
+}

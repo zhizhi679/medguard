@@ -1,0 +1,12 @@
+{
+  "age": 75,
+  "sex": "male",
+  "weight_kg": 53,
+  "scr_umol_l": 61.3,
+  "diagnoses": [],
+  "drugs": [
+    "deflazacort",
+    "desmopressin"
+  ],
+  "durations": {}
+}

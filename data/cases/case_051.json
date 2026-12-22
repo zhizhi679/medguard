@@ -1,0 +1,29 @@
+{
+  "case_id": "case_051",
+  "category": "positive",
+  "patient": {
+    "age": 65,
+    "sex": "male",
+    "weight_kg": 60,
+    "scr_umol_l": 61.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "amitriptyline",
+    "iohexol"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "amitriptyline",
+        "b": "iohexol",
+        "level": "Major",
+        "source_id": "DDInter:DDInter78/DDInter960"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 amitriptyline + iohexol"
+}

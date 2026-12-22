@@ -1,0 +1,21 @@
+{
+  "case_id": "case_107",
+  "category": "distractor",
+  "patient": {
+    "age": 81,
+    "sex": "female",
+    "weight_kg": 75,
+    "scr_umol_l": 53.1,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "美托洛尔"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": []
+  },
+  "note": "美托洛尔 不在任何规则覆盖内，不应触发"
+}

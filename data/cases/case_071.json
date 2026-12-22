@@ -1,0 +1,29 @@
+{
+  "case_id": "case_071",
+  "category": "positive",
+  "patient": {
+    "age": 72,
+    "sex": "female",
+    "weight_kg": 59,
+    "scr_umol_l": 54.4,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "floxuridine",
+    "leflunomide"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [
+      {
+        "a": "floxuridine",
+        "b": "leflunomide",
+        "level": "Major",
+        "source_id": "DDInter:DDInter742/DDInter1033"
+      }
+    ],
+    "missing": []
+  },
+  "note": "含 db 真实 Major 组合 floxuridine + leflunomide"
+}

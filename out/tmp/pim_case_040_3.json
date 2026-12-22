@@ -1,0 +1,11 @@
+{
+  "age": 73,
+  "sex": "male",
+  "weight_kg": 62,
+  "scr_umol_l": 242.9,
+  "diagnoses": [],
+  "drugs": [
+    "地高辛"
+  ],
+  "durations": {}
+}

@@ -1,0 +1,13 @@
+{
+  "age": 73,
+  "sex": "male",
+  "weight_kg": 88,
+  "scr_umol_l": 68.3,
+  "diagnoses": [],
+  "drugs": [
+    "培哚普利",
+    "螺内酯",
+    "格列吡嗪"
+  ],
+  "durations": {}
+}

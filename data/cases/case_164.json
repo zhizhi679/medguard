@@ -1,0 +1,22 @@
+{
+  "case_id": "case_164",
+  "category": "missing",
+  "patient": {
+    "age": 73,
+    "sex": "female",
+    "weight_kg": 65,
+    "diagnoses": [],
+    "durations": {}
+  },
+  "drugs": [
+    "二甲双胍"
+  ],
+  "expected": {
+    "pim_flags": [],
+    "ddi_pairs": [],
+    "missing": [
+      "scr_umol_l"
+    ]
+  },
+  "note": "故意缺 scr_umol_l，肾功能无法评估"
+}

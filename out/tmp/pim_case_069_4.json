@@ -1,0 +1,12 @@
+{
+  "age": 65,
+  "sex": "female",
+  "weight_kg": 75,
+  "scr_umol_l": 97.8,
+  "diagnoses": [],
+  "drugs": [
+    "opium",
+    "tranylcypromine"
+  ],
+  "durations": {}
+}

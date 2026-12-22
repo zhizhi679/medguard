@@ -1,0 +1,12 @@
+{
+  "age": 65,
+  "sex": "male",
+  "weight_kg": 60,
+  "scr_umol_l": 61.4,
+  "diagnoses": [],
+  "drugs": [
+    "amitriptyline",
+    "iohexol"
+  ],
+  "durations": {}
+}

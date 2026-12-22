@@ -1,0 +1,10 @@
+{
+  "age": 76,
+  "sex": "male",
+  "weight_kg": 75,
+  "diagnoses": [],
+  "drugs": [
+    "二甲双胍"
+  ],
+  "durations": {}
+}
