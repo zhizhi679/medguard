@@ -27,7 +27,7 @@ RxGuard 是一个面向老年共病患者的处方安全审查 Agent。输入一
 
 ## 整体架构
 
-Agent 由三层构成，逐层叠加，也是消融实验的四组配置依据。
+Agent 由三层构成，逐层叠加，也就是消融实验的四组配置。
 
 ### 工具层：四个工具
 
@@ -109,49 +109,95 @@ medguard/
 │   ├── renal_dose.py     肾功能剂量调整
 │   ├── verify.py         结论校验层
 │   ├── policy.py         策略拦截层
-│   ├── runners.py        评测运行器
-│   ├── evaluate.py       指标计算
+│   ├── evaluate.py       评测入口，负责跑完一组并按九项指标汇总
+│   ├── runners.py        runner 实现（llm 等）与调用编排
 │   ├── build_db.py       由原始数据构建 DDI 库
 │   ├── gen_cases.py      生成评测病例
 │   └── trace.py          工具调用链记录
 ├── rules/            别名表、PIM 规则、系统提示词
+├── data/cases/       180 例评测病例（case_001.json …）
 ├── tests/            回归测试与固定装置
-├── out/              运行产物（逐例 transcript 与结果 jsonl）
-├── db/               DDI 数据库
+├── out/
+│   ├── run_final/    正式结果 G0–G3，两轮分别为 *_results.jsonl 与 *_r2_results.jsonl
+│   └── transcripts/  逐例对话记录
+├── db/               DDI 数据库（drug.db）
 └── requirements.txt
 ```
 
 ## 快速开始
 
 ```bash
-# 1. 创建虚拟环境并安装依赖
+# 1. 创建虚拟环境
 python -m venv .venv
-# Windows: .\.venv\Scripts\Activate.ps1    macOS/Linux: source .venv/bin/activate
+.\.venv\Scripts\Activate.ps1        # macOS / Linux: source .venv/bin/activate
+
+# 2. 安装依赖
 pip install -r requirements.txt
 
-# 2. 配置密钥（参考 .env.example）
-copy .env.example .env        # 然后把 DEEPSEEK_API_KEY 填成自己的
+# 3. 配置密钥（参考 .env.example）
+copy .env.example .env              # 然后把 DEEPSEEK_API_KEY 填成自己的
 
-# 3. 构建 DDI 知识库
-python tools/build_db.py
+# 4. 构建 DDI 知识库
+python tools\build_db.py
 
-# 4. 生成评测病例
-python tools/gen_cases.py
-
-# 5. 跑一组评测（组别、轮次等参数见 tools/runners.py 开头说明）
-python tools/runners.py
-
-# 6. 计算指标
-python tools/evaluate.py
+# 5. （可选）重新生成 180 例评测病例，仓库已含 data/cases
+python tools\gen_cases.py
 ```
 
 密钥申请地址：`https://platform.deepseek.com`
+
+## 跑实验
+
+四组消融由同一个入口驱动，用 `--group` 切换配置：
+
+```powershell
+# 跑一组（以 G3 完整版为例）
+python tools\evaluate.py --runner llm --group G3 --no-transcript --no-set-detail
+
+# 一次跑完四组
+"G0","G1","G2","G3" | ForEach-Object { python tools\evaluate.py --runner llm --group $_ --no-transcript --no-set-detail }
+```
+
+常用参数：
+
+| 参数 | 作用 |
+| --- | --- |
+| `--runner llm` | 使用大模型 runner（G0–G3 均为 llm） |
+| `--group G0..G3` | 选择消融配置 |
+| `--no-transcript` | 只算指标，不落盘逐例 transcript，跑得快 |
+| `--no-set-detail` | 输出不打印逐例明细 |
+| `--limit 8` | 只跑前 N 例，用于改代码后的冒烟测试 |
+
+结果写入 `out/run_final/G{组别}_results.jsonl`；第二轮重复实验另存为 `G{组别}_r2_results.jsonl`，这是"九项指标两轮一致、只有误弃权率抖动"这一结论的依据。
+
+## 单独调用工具
+
+调试工具本身时可以直接跑，不经过 Agent：
+
+```powershell
+# 药名解析
+python tools\drug_resolve.py --drug "acetylsalicylic acid"
+
+# 相互作用查询（输入文件格式：{"drugs": ["warfarin", "ibuprofen"]}）
+python tools\ddi_check.py --in tmp_ddi.json
+
+# 肾功能剂量（直接喂一个病例文件）
+python tools\renal_dose.py --in data\cases\case_010.json
+```
+
+## 测试
+
+```powershell
+python tests\test_verify.py          # 校验层：缺失申报、source_id 归属、无依据断言
+python tests\test_policy.py          # 策略层：高危拦截与降级
+python tests\test_metric_revision.py # 指标口径（修复记账错误后的统一版本）
+```
 
 ## 可复现性
 
 - 病例生成固定 `seed=42`，同一份代码生成同一批 180 例
 - 系统提示词冻结，`sha256` 前 12 位为 `97824b2fcc66`，改动提示词即视为新实验
-- 每组各跑两轮，逐例结果保存在 `out/run_final/`
+- 参数统一为 `--runner llm --group GX --no-transcript --no-set-detail`，与结果表中的数字一一对应
 
 ## 安全与隐私
 
